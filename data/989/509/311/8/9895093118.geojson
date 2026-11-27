@@ -38,7 +38,8 @@
         85632625,
         85680183,
         102191573,
-        1092072113
+        1092072113,
+        9895094869
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -52,11 +53,12 @@
             "country_id":85632625,
             "county_id":1092072113,
             "locality_id":9895093118,
+            "macroregion_id":9895094869,
             "region_id":85680183
         }
     ],
     "wof:id":9895093118,
-    "wof:lastmodified":1795747213,
+    "wof:lastmodified":1795802717,
     "wof:name":"Kyaka II Refugee Camp",
     "wof:parent_id":1092072113,
     "wof:placetype":"locality",
