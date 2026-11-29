@@ -9,7 +9,20 @@
     "geom:bbox":"30.65427,0.34801,30.65427,0.34801",
     "geom:latitude":0.34801,
     "geom:longitude":30.65427,
+    "gn:admin1_code":"W",
+    "gn:admin2_code":"81",
+    "gn:asciiname":"Rwamwanja Refugee Camp",
+    "gn:country_code":"UG",
+    "gn:dem":1396,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132719,
+    "gn:latitude":0.34801,
+    "gn:longitude":30.65427,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Rwamwanja Refugee Camp",
     "gn:population":49700,
+    "gn:timezone":"Africa/Kampala",
     "iso:country":"UG",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 421202527 (Kibale), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132719: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132719"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093121,
-    "wof:lastmodified":1795747213,
+    "wof:lastmodified":1795933218,
     "wof:name":"Rwamwanja Refugee Camp",
     "wof:parent_id":421202527,
     "wof:placetype":"locality",
