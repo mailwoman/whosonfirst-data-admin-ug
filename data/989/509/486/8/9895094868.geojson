@@ -9,6 +9,18 @@
     "geom:bbox":"30.740743,1.367992,35.033049,4.218628",
     "geom:latitude":2.813092,
     "geom:longitude":32.940877,
+    "gn:admin1_code":"N",
+    "gn:asciiname":"Northern Region",
+    "gn:country_code":"UG",
+    "gn:dem":987,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":8260674,
+    "gn:latitude":2.7373,
+    "gn:longitude":31.88644,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Northern Region",
+    "gn:timezone":"Africa/Kampala",
     "iso:country":"UG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First region records Amolatar (85679799), Adjumani (85679833), Arua (85679837), Koboko (85679839), Nebbi (85679849), Moyo (85679853), Yumbe (85679857), Maracha (85679861), Kitgum (85679899), Gulu (85679905), Lira (85679909), Dokolo (85679913), Pader (85679917), Oyam (85679927), Kotido (85679999), Kaabong (85680007), Abim (85680013), Moroto (85680017), Nakapiripirit (85680021), Zombo (85680085), Amuru (85680139), Lamwo (85680147), Apac (85680151), Kole (85680157), Alebtong (85680161), Otuke (85680165), Agago (85680169), Napak (85680201), Amudat (85680209), Nwoya (85680247). A record is assigned to the first-level division GeoNames files the populated places inside its boundary under. For each of the 111 records, at least 91 percent of those places are under one division.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 8260674: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8260674"
         }
     ],
     "mz:hierarchy_label":1,
@@ -60,7 +77,7 @@
         }
     ],
     "wof:id":9895094868,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1795933218,
     "wof:name":"Northern Region",
     "wof:parent_id":85632625,
     "wof:placetype":"macroregion",

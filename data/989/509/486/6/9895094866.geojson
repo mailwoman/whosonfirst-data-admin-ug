@@ -9,6 +9,18 @@
     "geom:bbox":"31.01221,-1.001481,33.522632,1.678684",
     "geom:latitude":0.120366,
     "geom:longitude":32.267287,
+    "gn:admin1_code":"C",
+    "gn:asciiname":"Central Region",
+    "gn:country_code":"UG",
+    "gn:dem":1254,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":234594,
+    "gn:latitude":0.5,
+    "gn:longitude":32,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Central Region",
+    "gn:timezone":"Africa/Kampala",
     "iso:country":"UG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First region records Kalangala (85679769), Kayunga (85679787), Mukono (85679817), Sembabule (85679823), Mpigi (85679827), Kampala (85679867), Kiboga (85679871), Nakasongola (85679875), Wakiso (85679879), Luweero (85679881), Mubende (85679889), Mityana (85679891), Nakaseke (85679895), Rakai (85680025), Masaka (85680031), Buikwe (85680121), Buvuma (85680125), Butambala (85680131), Gomba (85680133), Lwengo (85680211), Lyantonde (85680215), Bukomansimbi (85680219), Kalungu (85680223), Kyankwanzi (1108808409). A record is assigned to the first-level division GeoNames files the populated places inside its boundary under. For each of the 111 records, at least 91 percent of those places are under one division.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 234594: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/234594"
         }
     ],
     "mz:hierarchy_label":1,
@@ -60,7 +77,7 @@
         }
     ],
     "wof:id":9895094866,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1795933218,
     "wof:name":"Central Region",
     "wof:parent_id":85632625,
     "wof:placetype":"macroregion",
