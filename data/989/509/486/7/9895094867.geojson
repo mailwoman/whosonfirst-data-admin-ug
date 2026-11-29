@@ -9,6 +9,18 @@
     "geom:bbox":"32.820667,-1,34.831583,2.417766",
     "geom:latitude":0.980362,
     "geom:longitude":33.730916,
+    "gn:admin1_code":"E",
+    "gn:asciiname":"Eastern Region",
+    "gn:country_code":"UG",
+    "gn:dem":1059,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":8260673,
+    "gn:latitude":0.96675,
+    "gn:longitude":33.82622,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Eastern Region",
+    "gn:timezone":"Africa/Kampala",
     "iso:country":"UG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First region records Jinja (85679773), Kumi (85679777), Kaberamaido (85679783), Iganga (85679789), Kamuli (85679795), Kaliro (85679803), Namutumba (85679807), Soroti (85679813), Pallisa (85679819), Kapchorwa (85679951), Bukwa (85679957), Sironko (85679961), Mbale (85679965), Manafwa (85679969), Bugiri (85679975), Busia (85679979), Butaleja (85679981), Mayuge (85679985), Tororo (85679989), Katakwi (85679995), Amuria (85680003), Ngora (85680089), Bukedea (85680095), Luuka (85680097), Buyende (85680103), Budaka (85680107), Kibuku (85680111), Serere (85680119), Kween (85680187), Bulambuli (85680195), Bududa (85680251). A record is assigned to the first-level division GeoNames files the populated places inside its boundary under. For each of the 111 records, at least 91 percent of those places are under one division.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 8260673: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8260673"
         }
     ],
     "mz:hierarchy_label":1,
@@ -60,7 +77,7 @@
         }
     ],
     "wof:id":9895094867,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1795933218,
     "wof:name":"Eastern Region",
     "wof:parent_id":85632625,
     "wof:placetype":"macroregion",

@@ -9,7 +9,20 @@
     "geom:bbox":"30.78281,1.18807,30.78281,1.18807",
     "geom:latitude":1.18807,
     "geom:longitude":30.78281,
+    "gn:admin1_code":"W",
+    "gn:admin2_code":"31",
+    "gn:asciiname":"Kyangwali Refugee Camp",
+    "gn:country_code":"UG",
+    "gn:dem":1178,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132716,
+    "gn:latitude":1.18807,
+    "gn:longitude":30.78281,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Kyangwali Refugee Camp",
     "gn:population":23847,
+    "gn:timezone":"Africa/Kampala",
     "iso:country":"UG",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1092069075 (Buhaguzi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132716: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132716"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895093119,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1795933218,
     "wof:name":"Kyangwali Refugee Camp",
     "wof:parent_id":1092069075,
     "wof:placetype":"locality",
