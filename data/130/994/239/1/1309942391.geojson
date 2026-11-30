@@ -29,6 +29,12 @@
     "lbl:bbox":"32.80444,0.60889,32.84444,0.64889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8134222953416: \"f0c192e6-f963-42fb-b118-9770ca10efa5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":228249
+        "gn:id":228249,
+        "ovtr:id":"f0c192e6-f963-42fb-b118-9770ca10efa5"
     },
     "wof:country":"UG",
     "wof:geomhash":"3957d3fcff537b41ec34024e124afea4",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1309942391,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Namalira",
     "wof:parent_id":1092073015,
     "wof:placetype":"locality",

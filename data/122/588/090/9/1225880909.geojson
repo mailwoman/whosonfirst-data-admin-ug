@@ -29,6 +29,12 @@
     "lbl:bbox":"32.08741,1.59492,32.12741,1.63492",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8149956310702: \"80348b1c-d7ec-4e9b-b372-758806caa28b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":231486
+        "gn:id":231486,
+        "ovtr:id":"80348b1c-d7ec-4e9b-b372-758806caa28b"
     },
     "wof:country":"UG",
     "wof:geomhash":"271678e06fa7a82b329d13c252a4ce62",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225880909,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kidugali",
     "wof:parent_id":1092069759,
     "wof:placetype":"locality",

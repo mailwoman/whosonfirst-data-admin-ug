@@ -29,6 +29,12 @@
     "lbl:bbox":"30.71333,-0.52,30.75333,-0.48",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998774346886: \"fa10d0f1-ce42-47e5-ab12-8aa8e9312d7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":232268
+        "gn:id":232268,
+        "ovtr:id":"fa10d0f1-ce42-47e5-ab12-8aa8e9312d7a"
     },
     "wof:country":"UG",
     "wof:geomhash":"a3bf2e9033e8f59b36d2850a9dc0e2d0",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343293401,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kanyarieru",
     "wof:parent_id":1092071287,
     "wof:placetype":"locality",

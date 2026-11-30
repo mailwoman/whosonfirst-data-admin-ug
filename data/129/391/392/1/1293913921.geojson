@@ -27,6 +27,12 @@
     "lbl:bbox":"33.07266,0.88123,33.11266,0.92123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345238553722: \"98d0e121-0250-4ac0-aba8-378ee6a8e3cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11553051
+        "gn:id":11553051,
+        "ovtr:id":"98d0e121-0250-4ac0-aba8-378ee6a8e3cc"
     },
     "wof:country":"UG",
     "wof:geomhash":"a4fc3432c8d65ff962e8ab234d2b36ff",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293913921,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bugombya",
     "wof:parent_id":1092068917,
     "wof:placetype":"locality",

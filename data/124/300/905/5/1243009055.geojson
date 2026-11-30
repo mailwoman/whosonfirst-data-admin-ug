@@ -29,6 +29,12 @@
     "lbl:bbox":"32.96644,1.60857,33.00644,1.64857",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8142997283243: \"c6960379-5d69-4d78-accc-d2fd757f8ad8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":227243
+        "gn:id":227243,
+        "ovtr:id":"c6960379-5d69-4d78-accc-d2fd757f8ad8"
     },
     "wof:country":"UG",
     "wof:geomhash":"76c980bafcebfbbc124f4adb39271257",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243009055,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Odekere",
     "wof:parent_id":1092070941,
     "wof:placetype":"locality",

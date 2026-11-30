@@ -29,6 +29,12 @@
     "lbl:bbox":"31.14667,0.91333,31.18667,0.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8762994162127: \"66c9617b-c7bb-47fa-9d7a-b83b71267bb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":231369
+        "gn:id":231369,
+        "ovtr:id":"66c9617b-c7bb-47fa-9d7a-b83b71267bb0"
     },
     "wof:country":"UG",
     "wof:geomhash":"a1cb7ca673a6f16d82bcea6ec57f4106",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309840813,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kijaguza",
     "wof:parent_id":1092068999,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"30.34667,0.16333,30.38667,0.20333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8801896709510: \"7725567b-4ca4-4098-a9e5-2597510f2cd5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":227764
+        "gn:id":227764,
+        "ovtr:id":"7725567b-4ca4-4098-a9e5-2597510f2cd5"
     },
     "wof:country":"UG",
     "wof:geomhash":"299e0c23a6ad25f5405706edf3045e7b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309842835,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nkongora",
     "wof:parent_id":421202527,
     "wof:placetype":"locality",

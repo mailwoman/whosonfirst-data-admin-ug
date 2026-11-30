@@ -27,6 +27,12 @@
     "lbl:bbox":"33.25476,0.80111,33.29476,0.84111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8246736460122: \"108850c1-ae85-4ae9-a073-29f09677d74c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11553194
+        "gn:id":11553194,
+        "ovtr:id":"108850c1-ae85-4ae9-a073-29f09677d74c"
     },
     "wof:country":"UG",
     "wof:geomhash":"207f71e0851f4143549305577773eb46",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259514293,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bukaibale",
     "wof:parent_id":1092068917,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"32.68239,0.40333,32.72239,0.44333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8309758738120: \"be3bbd45-7aa6-416d-8a95-2d876340ac25\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":234406
+        "gn:id":234406,
+        "ovtr:id":"be3bbd45-7aa6-416d-8a95-2d876340ac25"
     },
     "wof:country":"UG",
     "wof:geomhash":"77d06c2a9232aaa79e83045371acae34",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343992487,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bukerere",
     "wof:parent_id":1092072911,
     "wof:placetype":"locality",

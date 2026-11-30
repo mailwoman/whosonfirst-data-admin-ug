@@ -27,6 +27,12 @@
     "lbl:bbox":"33.10722,0.70055,33.14722,0.74055",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859148028423: \"3c555390-6366-4b18-842b-436083fde0c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11553440
+        "gn:id":11553440,
+        "ovtr:id":"3c555390-6366-4b18-842b-436083fde0c2"
     },
     "wof:country":"UG",
     "wof:geomhash":"560ae7217c02aeaed9540c185a761cda",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276474541,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bukulube",
     "wof:parent_id":1092070253,
     "wof:placetype":"locality",

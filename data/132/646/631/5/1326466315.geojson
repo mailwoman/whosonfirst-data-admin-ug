@@ -27,6 +27,12 @@
     "lbl:bbox":"33.0535,0.93051,33.0935,0.97051",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8096286584010: \"8f17051d-f64f-4299-bb13-a08868f2ef76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11553104
+        "gn:id":11553104,
+        "ovtr:id":"8f17051d-f64f-4299-bb13-a08868f2ef76"
     },
     "wof:country":"UG",
     "wof:geomhash":"3e2303d22c0ab99d72a31e705fdb8648",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326466315,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyebajatobona",
     "wof:parent_id":1092068917,
     "wof:placetype":"locality",

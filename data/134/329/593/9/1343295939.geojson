@@ -29,6 +29,12 @@
     "lbl:bbox":"32.88235,-0.01881,32.92235,0.02119",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8208735026907: \"0aaf8dba-e43e-4e11-baae-bd5691dc6b20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11357737
+        "gn:id":11357737,
+        "ovtr:id":"0aaf8dba-e43e-4e11-baae-bd5691dc6b20"
     },
     "wof:country":"UG",
     "wof:geomhash":"874eba3f99e6e53be389556badb13e07",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343295939,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaserera",
     "wof:parent_id":1092070099,
     "wof:placetype":"locality",

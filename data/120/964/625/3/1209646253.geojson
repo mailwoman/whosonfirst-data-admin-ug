@@ -29,6 +29,12 @@
     "lbl:bbox":"33.89874,0.31795,33.93874,0.35795",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065774172213: \"6c5106f6-ddbb-452a-91ef-80fda91966a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11259363
+        "gn:id":11259363,
+        "ovtr:id":"6c5106f6-ddbb-452a-91ef-80fda91966a2"
     },
     "wof:country":"UG",
     "wof:geomhash":"8be2e3dcb36547f26b1c2f52df2b6f71",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209646253,
-    "wof:lastmodified":1566595159,
+    "wof:lastmodified":1796066469,
     "wof:name":"Busitabulo",
     "wof:parent_id":85632625,
     "wof:placetype":"locality",

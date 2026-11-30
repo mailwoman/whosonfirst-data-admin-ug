@@ -27,6 +27,12 @@
     "lbl:bbox":"33.91628,0.94524,33.95628,0.98524",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8122359270929: \"e95d56b0-cd30-4b17-aa1e-6b170a571196\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11429882
+        "gn:id":11429882,
+        "ovtr:id":"e95d56b0-cd30-4b17-aa1e-6b170a571196"
     },
     "wof:country":"UG",
     "wof:geomhash":"07d5c94365fc9aea8fa547f3caacc40a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226179441,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nakisenyi",
     "wof:parent_id":1092068817,
     "wof:placetype":"locality",

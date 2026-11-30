@@ -29,6 +29,12 @@
     "lbl:bbox":"30.83,0.91333,30.87,0.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8986258164831: \"05716432-cf4d-4042-a1e2-f7d56a13472a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":231355
+        "gn:id":231355,
+        "ovtr:id":"05716432-cf4d-4042-a1e2-f7d56a13472a"
     },
     "wof:country":"UG",
     "wof:geomhash":"e190204714174e473307c52189461ccf",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343792607,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kijojomi",
     "wof:parent_id":1092070183,
     "wof:placetype":"locality",

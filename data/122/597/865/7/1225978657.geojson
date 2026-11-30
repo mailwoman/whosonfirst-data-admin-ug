@@ -27,6 +27,12 @@
     "lbl:bbox":"33.51871,0.94626,33.55871,0.98626",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8443857377239: \"f3805254-ebc1-4d90-ae43-99ffda22e869\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11429864
+        "gn:id":11429864,
+        "ovtr:id":"f3805254-ebc1-4d90-ae43-99ffda22e869"
     },
     "wof:country":"UG",
     "wof:geomhash":"3d6458e74a71181d5d3494c154a51eb6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225978657,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naibunga",
     "wof:parent_id":1092069483,
     "wof:placetype":"locality",

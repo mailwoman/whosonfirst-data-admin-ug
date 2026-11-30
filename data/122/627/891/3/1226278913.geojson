@@ -29,6 +29,12 @@
     "lbl:bbox":"29.69667,-1.22,29.73667,-1.18",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8062552562381: \"bc17cd38-1bcb-4d6b-bbb4-2eab5e69a44c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":227494
+        "gn:id":227494,
+        "ovtr:id":"bc17cd38-1bcb-4d6b-bbb4-2eab5e69a44c"
     },
     "wof:country":"UG",
     "wof:geomhash":"9085393b3ee3b6ee9e4cd4cae04a9e5a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226278913,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nyakalembe",
     "wof:parent_id":1092068877,
     "wof:placetype":"locality",

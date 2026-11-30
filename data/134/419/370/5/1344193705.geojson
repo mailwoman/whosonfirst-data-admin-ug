@@ -27,6 +27,12 @@
     "lbl:bbox":"34.15419,0.92456,34.19419,0.96456",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8151964915558: \"5ddf17c4-1ae6-48ad-b7d4-8f22cfd5308c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11433434
+        "gn:id":11433434,
+        "ovtr:id":"5ddf17c4-1ae6-48ad-b7d4-8f22cfd5308c"
     },
     "wof:country":"UG",
     "wof:geomhash":"ca8a4f28b6ec9353afc66837671b3820",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344193705,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulolero",
     "wof:parent_id":1092069563,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"31.6868,1.78829,31.7268,1.82829",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703011206306: \"569d8f9c-ab66-4849-9ac3-b3bd975c43a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8079566
+        "gn:id":8079566,
+        "ovtr:id":"569d8f9c-ab66-4849-9ac3-b3bd975c43a3"
     },
     "wof:country":"UG",
     "wof:geomhash":"147b34853cba7f0f0b8c554c2400c35b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344187659,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kihaguzi",
     "wof:parent_id":1092069799,
     "wof:placetype":"locality",

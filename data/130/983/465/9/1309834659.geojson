@@ -29,6 +29,12 @@
     "lbl:bbox":"32.01582,0.34973,32.05582,0.38973",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819354998792: \"5c78566e-d27c-4072-a58f-c97dffed21a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":228203
+        "gn:id":228203,
+        "ovtr:id":"5c78566e-d27c-4072-a58f-c97dffed21a6"
     },
     "wof:country":"UG",
     "wof:geomhash":"07f1b628e220bb95076ac0a7a7090fd0",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1309834659,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nambale",
     "wof:parent_id":1092072811,
     "wof:placetype":"locality",

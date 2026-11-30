@@ -27,6 +27,12 @@
     "lbl:bbox":"34.02299,0.53542,34.06299,0.57542",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8657672797028: \"371f8333-35b1-4068-ab82-755153b46f0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11432943
+        "gn:id":11432943,
+        "ovtr:id":"371f8333-35b1-4068-ab82-755153b46f0b"
     },
     "wof:country":"UG",
     "wof:geomhash":"7505b00cb28b5b2fbc217b16bff7e4d5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242708009,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Syanyonjo",
     "wof:parent_id":1092073897,
     "wof:placetype":"locality",

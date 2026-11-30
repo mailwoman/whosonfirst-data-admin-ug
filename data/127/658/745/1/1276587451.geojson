@@ -29,6 +29,12 @@
     "lbl:bbox":"32.21333,0.53,32.25333,0.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8508368459216: \"83d13443-2910-407d-a297-d1517ee8ab48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":230382
+        "gn:id":230382,
+        "ovtr:id":"83d13443-2910-407d-a297-d1517ee8ab48"
     },
     "wof:country":"UG",
     "wof:geomhash":"857a2b0bf8c0f0b5d0bdc5d8bbdd786f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276587451,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyanuna",
     "wof:parent_id":1092074461,
     "wof:placetype":"locality",

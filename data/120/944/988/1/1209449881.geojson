@@ -27,6 +27,12 @@
     "lbl:bbox":"33.28198,0.58494,33.32198,0.62494",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8006155052295: \"1c4035d9-de8d-446a-929c-c067a4a828eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11553583
+        "gn:id":11553583,
+        "ovtr:id":"1c4035d9-de8d-446a-929c-c067a4a828eb"
     },
     "wof:country":"UG",
     "wof:geomhash":"54575cc1d6a0e343254ed8d2a36ebbdf",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209449881,
-    "wof:lastmodified":1566595244,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nafugaki",
     "wof:parent_id":85632625,
     "wof:placetype":"locality",

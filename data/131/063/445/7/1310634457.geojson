@@ -27,6 +27,12 @@
     "lbl:bbox":"33.04971,0.65648,33.08971,0.69648",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8988251245723: \"07631b2a-a0bc-468e-a5af-e2db2615d2a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11553319
+        "gn:id":11553319,
+        "ovtr:id":"07631b2a-a0bc-468e-a5af-e2db2615d2a7"
     },
     "wof:country":"UG",
     "wof:geomhash":"5468f170a81aa7a9a3e2f463c8f31a51",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310634457,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Namulumba",
     "wof:parent_id":1092070253,
     "wof:placetype":"locality",

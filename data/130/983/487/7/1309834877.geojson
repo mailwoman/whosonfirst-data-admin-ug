@@ -27,6 +27,12 @@
     "lbl:bbox":"33.75911,0.76174,33.79911,0.80174",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8008333916040: \"0f000828-da42-4a89-adb1-36d4f97ac85a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11429799
+        "gn:id":11429799,
+        "ovtr:id":"0f000828-da42-4a89-adb1-36d4f97ac85a"
     },
     "wof:country":"UG",
     "wof:geomhash":"42b4e4d441bd0ad094bbecdb0d40384d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309834877,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bugalibudomero",
     "wof:parent_id":1092069849,
     "wof:placetype":"locality",

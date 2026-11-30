@@ -27,6 +27,12 @@
     "lbl:bbox":"33.13071,0.83303,33.17071,0.87303",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8784642719533: \"b07a248a-2e71-431c-bd4a-534a8053d605\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11553064
+        "gn:id":11553064,
+        "ovtr:id":"b07a248a-2e71-431c-bd4a-534a8053d605"
     },
     "wof:country":"UG",
     "wof:geomhash":"61b1274bb6af6f160900b5123137223f",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209041633,
-    "wof:lastmodified":1566595216,
+    "wof:lastmodified":1796066469,
     "wof:name":"Budawudi",
     "wof:parent_id":85632625,
     "wof:placetype":"locality",

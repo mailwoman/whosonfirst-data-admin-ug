@@ -29,6 +29,12 @@
     "lbl:bbox":"32.9478,0.19281,32.9878,0.23281",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391191632409: \"5e9a7141-e48e-48c7-8c5a-2cf6a92a2635\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":228426
+        "gn:id":228426,
+        "ovtr:id":"5e9a7141-e48e-48c7-8c5a-2cf6a92a2635"
     },
     "wof:country":"UG",
     "wof:geomhash":"9aac5f3aadfa2411be7dc00f41def975",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209350693,
-    "wof:lastmodified":1566595210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nakaseta",
     "wof:parent_id":85632625,
     "wof:placetype":"locality",

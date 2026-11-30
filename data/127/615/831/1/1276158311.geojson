@@ -29,6 +29,12 @@
     "lbl:bbox":"29.81333,-1.18667,29.85333,-1.14667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8122341490358: \"48df2034-565d-439b-9e67-9f6ce20f036a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":226521
+        "gn:id":226521,
+        "ovtr:id":"48df2034-565d-439b-9e67-9f6ce20f036a"
     },
     "wof:country":"UG",
     "wof:geomhash":"43edafd2d61332bc3f003ab5577f4c59",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276158311,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rwamabale",
     "wof:parent_id":1092073673,
     "wof:placetype":"locality",

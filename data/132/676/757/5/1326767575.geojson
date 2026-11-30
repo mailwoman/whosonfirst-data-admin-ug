@@ -29,6 +29,12 @@
     "lbl:bbox":"33.1896,0.36329,33.2296,0.40329",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8039882784688: \"74847834-487b-438f-a92a-a28066e101ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11356587
+        "gn:id":11356587,
+        "ovtr:id":"74847834-487b-438f-a92a-a28066e101ea"
     },
     "wof:country":"UG",
     "wof:geomhash":"ef72750bcc89d8bc0786c2410fae4060",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326767575,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kikubo-Butayi",
     "wof:parent_id":1092069145,
     "wof:placetype":"locality",

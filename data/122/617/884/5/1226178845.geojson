@@ -27,6 +27,12 @@
     "lbl:bbox":"34.09473,0.90085,34.13473,0.94085",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8078757445326: \"94acb4bf-8baf-4ce1-8808-249e3580e127\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11433646
+        "gn:id":11433646,
+        "ovtr:id":"94acb4bf-8baf-4ce1-8808-249e3580e127"
     },
     "wof:country":"UG",
     "wof:geomhash":"3fa3f5878cf4a0777a981ac632f48163",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226178845,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Magengele",
     "wof:parent_id":1092069563,
     "wof:placetype":"locality",

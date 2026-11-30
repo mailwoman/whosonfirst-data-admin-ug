@@ -29,6 +29,12 @@
     "lbl:bbox":"30.06916,-0.55181,30.10916,-0.51181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8619910357867: \"bce6437c-336f-4e85-ad28-1b12053f4d71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8643191
+        "gn:id":8643191,
+        "ovtr:id":"bce6437c-336f-4e85-ad28-1b12053f4d71"
     },
     "wof:country":"UG",
     "wof:geomhash":"96e620a1183cbbf6b5414a6225478cfb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327364963,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nyabubaare",
     "wof:parent_id":1092070703,
     "wof:placetype":"locality",

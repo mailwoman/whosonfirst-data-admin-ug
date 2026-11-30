@@ -29,6 +29,12 @@
     "lbl:bbox":"30.74667,-0.50333,30.78667,-0.46333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612316903826: \"d03df3bb-7bab-4442-b33f-78407cdf3e02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":229627
+        "gn:id":229627,
+        "ovtr:id":"d03df3bb-7bab-4442-b33f-78407cdf3e02"
     },
     "wof:country":"UG",
     "wof:geomhash":"d25a0dc4636a3bf4de4aec3534b72eed",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293423623,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lwenkanja",
     "wof:parent_id":1092071287,
     "wof:placetype":"locality",

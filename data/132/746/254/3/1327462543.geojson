@@ -29,6 +29,12 @@
     "lbl:bbox":"33.90903,0.27437,33.94903,0.31437",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8359831158486: \"df0dfe54-a887-4007-bc22-a04f741f4892\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11259369
+        "gn:id":11259369,
+        "ovtr:id":"df0dfe54-a887-4007-bc22-a04f741f4892"
     },
     "wof:country":"UG",
     "wof:geomhash":"c78923c7bdfeff30bfcc9b59d13b4317",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327462543,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Munyanjo",
     "wof:parent_id":1092073897,
     "wof:placetype":"locality",

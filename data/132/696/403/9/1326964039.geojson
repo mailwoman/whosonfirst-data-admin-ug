@@ -27,6 +27,12 @@
     "lbl:bbox":"32.01066,0.20756,32.05066,0.24756",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8325361128217: \"450251c9-ca3f-4aae-b508-21862e4e432b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11552429
+        "gn:id":11552429,
+        "ovtr:id":"450251c9-ca3f-4aae-b508-21862e4e432b"
     },
     "wof:country":"UG",
     "wof:geomhash":"996b53b3203a0c133a927374287e8e08",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326964039,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kimanyi",
     "wof:parent_id":1092070589,
     "wof:placetype":"locality",

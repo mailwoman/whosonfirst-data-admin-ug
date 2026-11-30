@@ -29,6 +29,12 @@
     "lbl:bbox":"31.53,0.21333,31.57,0.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8564120637804: \"1bf13d12-88a3-4c6d-b4cf-979cf2d449a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":230468
+        "gn:id":230468,
+        "ovtr:id":"1bf13d12-88a3-4c6d-b4cf-979cf2d449a3"
     },
     "wof:country":"UG",
     "wof:geomhash":"c699cc599f5e595b2f0cb08b06a97b02",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293920225,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyambobo",
     "wof:parent_id":1092070589,
     "wof:placetype":"locality",

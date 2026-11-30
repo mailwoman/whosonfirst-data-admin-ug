@@ -29,6 +29,12 @@
     "lbl:bbox":"32.83045,0.304,32.87045,0.344",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8129980277489: \"0a0f6082-ff73-42a2-baf5-a6f60e0a7353\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11357330
+        "gn:id":11357330,
+        "ovtr:id":"0a0f6082-ff73-42a2-baf5-a6f60e0a7353"
     },
     "wof:country":"UG",
     "wof:geomhash":"75a70d4b2d9ed453ee4f9f931eccecb8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1277105983,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kisoloza",
     "wof:parent_id":1092072911,
     "wof:placetype":"locality",

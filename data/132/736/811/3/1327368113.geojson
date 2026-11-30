@@ -27,6 +27,12 @@
     "lbl:bbox":"33.03111,0.81569,33.07111,0.85569",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8489211584939: \"867f6a07-3926-4900-9bb3-a68f4c0e485e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11553073
+        "gn:id":11553073,
+        "ovtr:id":"867f6a07-3926-4900-9bb3-a68f4c0e485e"
     },
     "wof:country":"UG",
     "wof:geomhash":"0bbbd64e869c145faef0fc5c2eb96a4f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327368113,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Busobya",
     "wof:parent_id":1092070253,
     "wof:placetype":"locality",

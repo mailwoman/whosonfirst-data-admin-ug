@@ -29,6 +29,12 @@
     "lbl:bbox":"29.91333,-1.15333,29.95333,-1.11333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8916720557248: \"9c6d5f86-ceb8-4316-86ef-cf47d75115fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":233180
+        "gn:id":233180,
+        "ovtr:id":"9c6d5f86-ceb8-4316-86ef-cf47d75115fc"
     },
     "wof:country":"UG",
     "wof:geomhash":"1d6183497d9f4e32a222c055a62c4bd3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310537803,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ishingiro",
     "wof:parent_id":1092073673,
     "wof:placetype":"locality",

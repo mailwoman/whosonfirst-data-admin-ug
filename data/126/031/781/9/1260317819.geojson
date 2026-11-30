@@ -29,6 +29,12 @@
     "lbl:bbox":"32.97148,0.34124,33.01148,0.38124",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8406176445463: \"e11a4c13-2f10-44a5-8a77-469eb4cac2df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11357271
+        "gn:id":11357271,
+        "ovtr:id":"e11a4c13-2f10-44a5-8a77-469eb4cac2df"
     },
     "wof:country":"UG",
     "wof:geomhash":"bb326593104604b9fc9e2c56febb2824",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260317819,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulavujja",
     "wof:parent_id":1092069145,
     "wof:placetype":"locality",

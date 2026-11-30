@@ -27,6 +27,12 @@
     "lbl:bbox":"33.03837,0.52952,33.07837,0.56952",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391097215534: \"402623be-79f1-471e-b76e-4496eba48c50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11553365
+        "gn:id":11553365,
+        "ovtr:id":"402623be-79f1-471e-b76e-4496eba48c50"
     },
     "wof:country":"UG",
     "wof:geomhash":"1991c29c818f98f8d886a03445420873",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226278633,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Namakadwa",
     "wof:parent_id":1092073141,
     "wof:placetype":"locality",

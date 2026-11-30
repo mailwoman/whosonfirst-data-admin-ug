@@ -29,6 +29,12 @@
     "lbl:bbox":"32.23,1.34667,32.27,1.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678058599826: \"18f2f159-7194-40bf-93e8-84387526dc41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":228312
+        "gn:id":228312,
+        "ovtr:id":"18f2f159-7194-40bf-93e8-84387526dc41"
     },
     "wof:country":"UG",
     "wof:geomhash":"d28dc95385f18a114309dd455b2ae2e4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226476519,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nalakonge",
     "wof:parent_id":1092069759,
     "wof:placetype":"locality",

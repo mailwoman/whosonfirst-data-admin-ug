@@ -29,6 +29,12 @@
     "lbl:bbox":"31.3283,1.48786,31.3683,1.52786",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8014402949997: \"9bb60917-7f2a-4139-8140-76b90b7adc8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8080789
+        "gn:id":8080789,
+        "ovtr:id":"9bb60917-7f2a-4139-8140-76b90b7adc8a"
     },
     "wof:country":"UG",
     "wof:geomhash":"bd5bdeb67cf45b6ca5d0d4654dc1bf3f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243009597,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bwenderu",
     "wof:parent_id":1092068961,
     "wof:placetype":"locality",

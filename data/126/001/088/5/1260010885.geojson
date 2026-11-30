@@ -27,6 +27,12 @@
     "lbl:bbox":"33.21063,0.97291,33.25063,1.01291",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8939612759376: \"f65daadb-149a-46fb-88a1-ebeb82bd8fff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11553015
+        "gn:id":11553015,
+        "ovtr:id":"f65daadb-149a-46fb-88a1-ebeb82bd8fff"
     },
     "wof:country":"UG",
     "wof:geomhash":"25ddfb845930527b954b06798a255d43",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260010885,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bukwanga-Musano",
     "wof:parent_id":1092068855,
     "wof:placetype":"locality",

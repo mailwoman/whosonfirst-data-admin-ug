@@ -29,6 +29,12 @@
     "lbl:bbox":"32.96247,0.36935,33.00247,0.40935",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253547623093: \"fd5f9fb6-ed82-4709-8887-e668da225c95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11357261
+        "gn:id":11357261,
+        "ovtr:id":"fd5f9fb6-ed82-4709-8887-e668da225c95"
     },
     "wof:country":"UG",
     "wof:geomhash":"8fd3849a750f94581d064524c4010ac4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1210051333,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kasirinya",
     "wof:parent_id":1092069145,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"31.33,-0.45333,31.37,-0.41333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8047802229942: \"7b52dcd0-feb8-4efa-a601-6fedf654287b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":234761
+        "gn:id":234761,
+        "ovtr:id":"7b52dcd0-feb8-4efa-a601-6fedf654287b"
     },
     "wof:country":"UG",
     "wof:geomhash":"55549fc20900a300602f66d84fdb7740",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310532821,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Birinuma",
     "wof:parent_id":1092069393,
     "wof:placetype":"locality",

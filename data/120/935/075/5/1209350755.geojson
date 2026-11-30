@@ -27,6 +27,12 @@
     "lbl:bbox":"33.05314,0.74084,33.09314,0.78084",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196988461041: \"4f68880c-969b-4fac-bbf3-2f853d274422\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11552950
+        "gn:id":11552950,
+        "ovtr:id":"4f68880c-969b-4fac-bbf3-2f853d274422"
     },
     "wof:country":"UG",
     "wof:geomhash":"19bc05c49ed6bca4995ffb2160ab676d",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209350755,
-    "wof:lastmodified":1566595210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bukyatifu",
     "wof:parent_id":85632625,
     "wof:placetype":"locality",

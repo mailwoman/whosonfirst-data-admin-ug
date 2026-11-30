@@ -29,6 +29,12 @@
     "lbl:bbox":"33.58584,0.55432,33.62584,0.59432",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8132259823041: \"7961389f-17af-44ec-8f24-dd2b108296f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":234152
+        "gn:id":234152,
+        "ovtr:id":"7961389f-17af-44ec-8f24-dd2b108296f3"
     },
     "wof:country":"UG",
     "wof:geomhash":"ed25bd83e227177e9a07c8aef5a2d562",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360218763,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bunyantole",
     "wof:parent_id":1092069033,
     "wof:placetype":"locality",

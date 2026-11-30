@@ -29,6 +29,12 @@
     "lbl:bbox":"31.78,0.08,31.82,0.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061252590301: \"9810d9cc-2cc0-4701-b334-c1ab758a0d72\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":232673
+        "gn:id":232673,
+        "ovtr:id":"9810d9cc-2cc0-4701-b334-c1ab758a0d72"
     },
     "wof:country":"UG",
     "wof:geomhash":"117682c1b370883165b088ffb92236bc",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243203089,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kakinga",
     "wof:parent_id":1092070589,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"32.76892,1.65913,32.80892,1.69913",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8084045143259: \"d268fe36-285c-434b-b8f5-174df390bdd9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":235476
+        "gn:id":235476,
+        "ovtr:id":"d268fe36-285c-434b-b8f5-174df390bdd9"
     },
     "wof:country":"UG",
     "wof:geomhash":"263a4b4990f543efc3b50342ca289d77",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310712393,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adongoyere",
     "wof:parent_id":1092071719,
     "wof:placetype":"locality",

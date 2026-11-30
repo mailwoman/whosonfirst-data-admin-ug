@@ -27,6 +27,12 @@
     "lbl:bbox":"32.27048,0.13209,32.31048,0.17209",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8456459228878: \"2d0f1e18-6055-4dd1-bb87-fb615abd30ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11552577
+        "gn:id":11552577,
+        "ovtr:id":"2d0f1e18-6055-4dd1-bb87-fb615abd30ef"
     },
     "wof:country":"UG",
     "wof:geomhash":"ae78cf0e9886be9d350d801156c939fd",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276695761,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Konkoma",
     "wof:parent_id":1092072705,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"33.20214,0.81658,33.24214,0.85658",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933507995612: \"8c905f47-e9fd-472e-a562-dc9d77f8cfe9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11552978
+        "gn:id":11552978,
+        "ovtr:id":"8c905f47-e9fd-472e-a562-dc9d77f8cfe9"
     },
     "wof:country":"UG",
     "wof:geomhash":"98caa6977b21b57438d95a938691f309",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209041395,
-    "wof:lastmodified":1566595216,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalbanda",
     "wof:parent_id":85632625,
     "wof:placetype":"locality",

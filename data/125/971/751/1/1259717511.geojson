@@ -29,6 +29,12 @@
     "lbl:bbox":"32.82447,0.37044,32.86447,0.41044",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8042416068401: \"1182d178-5d67-4b73-bc53-4971daa4de17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11357245
+        "gn:id":11357245,
+        "ovtr:id":"1182d178-5d67-4b73-bc53-4971daa4de17"
     },
     "wof:country":"UG",
     "wof:geomhash":"2e187528b51498115641786c4f091b97",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259717511,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Walusibi",
     "wof:parent_id":1092072911,
     "wof:placetype":"locality",

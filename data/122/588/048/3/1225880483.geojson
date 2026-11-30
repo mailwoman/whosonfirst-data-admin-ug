@@ -29,6 +29,12 @@
     "lbl:bbox":"31.28602,1.58232,31.32602,1.62232",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8264126082407: \"c12712a2-cb3c-4613-9ca6-7a565365daec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8080910
+        "gn:id":8080910,
+        "ovtr:id":"c12712a2-cb3c-4613-9ca6-7a565365daec"
     },
     "wof:country":"UG",
     "wof:geomhash":"17584943bd33973f48a1ef35a452a46f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225880483,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kisukma",
     "wof:parent_id":1092068961,
     "wof:placetype":"locality",

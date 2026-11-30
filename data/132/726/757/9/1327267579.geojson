@@ -27,6 +27,12 @@
     "lbl:bbox":"32.24258,0.18832,32.28258,0.22832",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8640134694855: \"7bd7700e-7c9d-4ef9-9cb3-647807613456\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11552582
+        "gn:id":11552582,
+        "ovtr:id":"7bd7700e-7c9d-4ef9-9cb3-647807613456"
     },
     "wof:country":"UG",
     "wof:geomhash":"e6b3c4f75ddff00a38a8a2a3c068b7b8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327267579,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kadakiro",
     "wof:parent_id":1092072705,
     "wof:placetype":"locality",

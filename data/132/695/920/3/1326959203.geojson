@@ -27,6 +27,12 @@
     "lbl:bbox":"32.47677,0.26706,32.51677,0.30706",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8807465705021: \"cede26d1-fd7a-47b4-9f93-10d82e0c2543\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11551977
+        "gn:id":11551977,
+        "ovtr:id":"cede26d1-fd7a-47b4-9f93-10d82e0c2543"
     },
     "wof:country":"UG",
     "wof:geomhash":"6d02bc389411083e7bea19a5bab12370",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326959203,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wakimesi",
     "wof:parent_id":1092074461,
     "wof:placetype":"locality",

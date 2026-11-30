@@ -29,6 +29,12 @@
     "lbl:bbox":"33.73072,3.62951,33.77072,3.66951",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024153518459: \"e48a8b1a-226c-4591-af0a-ab63c2722f70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":230123
+        "gn:id":230123,
+        "ovtr:id":"e48a8b1a-226c-4591-af0a-ab63c2722f70"
     },
     "wof:country":"UG",
     "wof:geomhash":"38d21e9a22d82fa11d3a6b055ce24832",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293303149,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loitanit",
     "wof:parent_id":1092070399,
     "wof:placetype":"locality",

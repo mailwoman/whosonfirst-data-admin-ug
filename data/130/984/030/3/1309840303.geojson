@@ -27,6 +27,12 @@
     "lbl:bbox":"30.21292,0.49617,30.25292,0.53617",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220585454088: \"f13b79be-ee0b-4ea1-99a8-74b4a658ea76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11402034
+        "gn:id":11402034,
+        "ovtr:id":"f13b79be-ee0b-4ea1-99a8-74b4a658ea76"
     },
     "wof:country":"UG",
     "wof:geomhash":"82f0f61bc972ba8517ddf9163bc3b708",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309840303,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyarazini",
     "wof:parent_id":1092069635,
     "wof:placetype":"locality",

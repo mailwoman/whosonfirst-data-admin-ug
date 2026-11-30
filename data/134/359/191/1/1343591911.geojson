@@ -27,6 +27,12 @@
     "lbl:bbox":"34.18373,0.96001,34.22373,1.00001",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330026320263: \"fca71fe6-2416-4117-9947-a1e463e4532b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11433443
+        "gn:id":11433443,
+        "ovtr:id":"fca71fe6-2416-4117-9947-a1e463e4532b"
     },
     "wof:country":"UG",
     "wof:geomhash":"4091c3da235ea2632915e9d779b0d13d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343591911,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nakhaboko",
     "wof:parent_id":1092069563,
     "wof:placetype":"locality",

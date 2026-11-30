@@ -29,6 +29,12 @@
     "lbl:bbox":"30.11333,-0.90333,30.15333,-0.86333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070925223459: \"d900477d-cb8a-497f-8228-3e78a1603435\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":227763
+        "gn:id":227763,
+        "ovtr:id":"d900477d-cb8a-497f-8228-3e78a1603435"
     },
     "wof:country":"UG",
     "wof:geomhash":"7e5d1cbb81579a33e68fb4d8760dbb10",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243203301,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nkongoro",
     "wof:parent_id":1092071063,
     "wof:placetype":"locality",

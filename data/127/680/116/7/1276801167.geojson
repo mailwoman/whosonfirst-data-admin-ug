@@ -29,6 +29,12 @@
     "lbl:bbox":"33.92317,0.31562,33.96317,0.35562",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8667665212577: \"7849cf22-754b-4fd6-8eb2-2fd760048444\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11259365
+        "gn:id":11259365,
+        "ovtr:id":"7849cf22-754b-4fd6-8eb2-2fd760048444"
     },
     "wof:country":"UG",
     "wof:geomhash":"d07b896602c4aaa652ce47068c3ad98d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276801167,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ruahimba",
     "wof:parent_id":1092073897,
     "wof:placetype":"locality",

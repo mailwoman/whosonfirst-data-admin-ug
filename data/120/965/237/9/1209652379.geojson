@@ -29,6 +29,12 @@
     "lbl:bbox":"31.11333,0.88,31.15333,0.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8571383643331: \"f7266704-4c4f-4908-b99c-5b51809a42e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":228715
+        "gn:id":228715,
+        "ovtr:id":"f7266704-4c4f-4908-b99c-5b51809a42e0"
     },
     "wof:country":"UG",
     "wof:geomhash":"ece9a57e457089d51c88aab509dfad8a",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209652379,
-    "wof:lastmodified":1566595153,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mutakata",
     "wof:parent_id":85632625,
     "wof:placetype":"locality",

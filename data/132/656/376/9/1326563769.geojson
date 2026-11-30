@@ -29,6 +29,12 @@
     "lbl:bbox":"33.19733,1.5038,33.23733,1.5438",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010695055616: \"f4d0fefc-b0f2-45d4-9400-8f75e47aaa92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":232856
+        "gn:id":232856,
+        "ovtr:id":"f4d0fefc-b0f2-45d4-9400-8f75e47aaa92"
     },
     "wof:country":"UG",
     "wof:geomhash":"0d14eb516dcfc7a8e2e19f8e5038a6cd",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326563769,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kadungulu",
     "wof:parent_id":1092071333,
     "wof:placetype":"locality",

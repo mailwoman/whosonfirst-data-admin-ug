@@ -27,6 +27,12 @@
     "lbl:bbox":"32.09308,0.40815,32.13308,0.44815",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8441591286673: \"317a804c-82c3-4ff0-bec1-ae4617b328b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11551822
+        "gn:id":11551822,
+        "ovtr:id":"317a804c-82c3-4ff0-bec1-ae4617b328b2"
     },
     "wof:country":"UG",
     "wof:geomhash":"5003cc67b1693bc9f7e7b19742b4199d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226374099,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamuvobe",
     "wof:parent_id":1092072811,
     "wof:placetype":"locality",

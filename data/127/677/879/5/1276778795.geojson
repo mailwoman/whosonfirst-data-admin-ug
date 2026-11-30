@@ -29,6 +29,12 @@
     "lbl:bbox":"32.94497,1.65591,32.98497,1.69591",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504936867195: \"eec8426f-1d0f-4d17-ad46-d5dd8f02be3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":235600
+        "gn:id":235600,
+        "ovtr:id":"eec8426f-1d0f-4d17-ad46-d5dd8f02be3b"
     },
     "wof:country":"UG",
     "wof:geomhash":"0d684ea15c596408603a5fd5c4463db2",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276778795,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abarekori",
     "wof:parent_id":1092071719,
     "wof:placetype":"locality",

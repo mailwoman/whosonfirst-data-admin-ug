@@ -29,6 +29,12 @@
     "lbl:bbox":"31.96333,0.68,32.00333,0.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011256603296: \"26a1e648-b745-49b6-a1a9-91368a4cea61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":227919
+        "gn:id":227919,
+        "ovtr:id":"26a1e648-b745-49b6-a1a9-91368a4cea61"
     },
     "wof:country":"UG",
     "wof:geomhash":"24f7f0721292b4e913c5336c2b9abfe1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326760887,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ndirawelu",
     "wof:parent_id":1092071543,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"31.18,-0.47,31.22,-0.43",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8910604143679: \"2548a96c-72a0-400f-be01-d93b32ab4b2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":229691
+        "gn:id":229691,
+        "ovtr:id":"2548a96c-72a0-400f-be01-d93b32ab4b2a"
     },
     "wof:country":"UG",
     "wof:geomhash":"14450f07a66f84b30d0a0778255af868",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259817495,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lwamawungu",
     "wof:parent_id":1092070975,
     "wof:placetype":"locality",

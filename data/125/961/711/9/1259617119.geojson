@@ -29,6 +29,12 @@
     "lbl:bbox":"32.44667,1.06333,32.48667,1.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8132654111902: \"35fd1b8d-c995-4bd7-bbae-59d30e05c622\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":230521
+        "gn:id":230521,
+        "ovtr:id":"35fd1b8d-c995-4bd7-bbae-59d30e05c622"
     },
     "wof:country":"UG",
     "wof:geomhash":"98b63bd62614d8e02cf6ad2b447aecb7",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259617119,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyabutaika",
     "wof:parent_id":1092069759,
     "wof:placetype":"locality",

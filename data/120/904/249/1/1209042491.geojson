@@ -27,6 +27,12 @@
     "lbl:bbox":"34.0735,0.50294,34.1135,0.54294",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8038710560591: \"336ee9e5-4836-407b-825f-22c7abc6c0e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11432972
+        "gn:id":11432972,
+        "ovtr:id":"336ee9e5-4836-407b-825f-22c7abc6c0e3"
     },
     "wof:country":"UG",
     "wof:geomhash":"45f267bf8d8dd0bd581d56d5d56083bb",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209042491,
-    "wof:lastmodified":1566595217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Okame-Abochete",
     "wof:parent_id":85632625,
     "wof:placetype":"locality",

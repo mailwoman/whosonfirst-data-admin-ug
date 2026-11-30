@@ -27,6 +27,12 @@
     "lbl:bbox":"33.2019,0.82794,33.2419,0.86794",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891466408186: \"b2b5fead-5bae-4674-94dd-ba1b158d1fdb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11552985
+        "gn:id":11552985,
+        "ovtr:id":"b2b5fead-5bae-4674-94dd-ba1b158d1fdb"
     },
     "wof:country":"UG",
     "wof:geomhash":"421d662421daf98d129f248e3f2be7c8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226082379,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mpakitoni",
     "wof:parent_id":1092068917,
     "wof:placetype":"locality",

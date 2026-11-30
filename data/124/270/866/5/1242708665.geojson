@@ -27,6 +27,12 @@
     "lbl:bbox":"33.84489,1.58798,33.88489,1.62798",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516274456095: \"92368d0a-f64b-457b-b537-3b50cc22e122\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11498103
+        "gn:id":11498103,
+        "ovtr:id":"92368d0a-f64b-457b-b537-3b50cc22e122"
     },
     "wof:country":"UG",
     "wof:geomhash":"2a38571946968fbf9aeac5f9ef28168d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242708665,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamodakima",
     "wof:parent_id":1092073107,
     "wof:placetype":"locality",

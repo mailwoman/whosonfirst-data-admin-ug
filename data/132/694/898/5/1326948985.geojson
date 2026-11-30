@@ -29,6 +29,12 @@
     "lbl:bbox":"30.86758,2.98044,30.90758,3.02044",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8004867107828: \"41f70d2f-0b87-44d3-840a-aae4b9725a59\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":233405
+        "gn:id":233405,
+        "ovtr:id":"41f70d2f-0b87-44d3-840a-aae4b9725a59"
     },
     "wof:country":"UG",
     "wof:geomhash":"efb29e0f86a10446b05aec725a5d5381",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326948985,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Giligili",
     "wof:parent_id":1092068591,
     "wof:placetype":"locality",

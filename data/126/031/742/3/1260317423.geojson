@@ -29,6 +29,12 @@
     "lbl:bbox":"31.74667,-0.57,31.78667,-0.53",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8068358417639: \"7da51a80-da9d-41dc-b93a-8e33e84d3655\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":231858
+        "gn:id":231858,
+        "ovtr:id":"7da51a80-da9d-41dc-b93a-8e33e84d3655"
     },
     "wof:country":"UG",
     "wof:geomhash":"29d86174a9203a73ac1c255cc518e30a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260317423,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Katinyondo",
     "wof:parent_id":1092069393,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"34.10647,0.89359,34.14647,0.93359",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8924520245405: \"2a8a669b-eee8-4201-a12a-c53f61e5a316\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11433648
+        "gn:id":11433648,
+        "ovtr:id":"2a8a669b-eee8-4201-a12a-c53f61e5a316"
     },
     "wof:country":"UG",
     "wof:geomhash":"492acbd436730b772471589481fe6834",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243484995,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Makhonje",
     "wof:parent_id":1092069563,
     "wof:placetype":"locality",

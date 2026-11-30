@@ -27,6 +27,12 @@
     "lbl:bbox":"33.15925,0.58548,33.19925,0.62548",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136660670731: \"b34987d1-6242-459e-9183-e08d7d766671\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11553397
+        "gn:id":11553397,
+        "ovtr:id":"b34987d1-6242-459e-9183-e08d7d766671"
     },
     "wof:country":"UG",
     "wof:geomhash":"ca0a06e36d3855db5464f3d7b9dca742",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225979297,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kagomamakota",
     "wof:parent_id":1092071019,
     "wof:placetype":"locality",

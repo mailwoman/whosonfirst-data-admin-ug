@@ -29,6 +29,12 @@
     "lbl:bbox":"31.34987,2.69171,31.38987,2.73171",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271603179411: \"65ff3758-944b-44e1-a70e-2b269a82c743\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8081035
+        "gn:id":8081035,
+        "ovtr:id":"65ff3758-944b-44e1-a70e-2b269a82c743"
     },
     "wof:country":"UG",
     "wof:geomhash":"2c9c8e9f5bc0e762a4fd2bdb4aa84922",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242981407,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oborowiyo",
     "wof:parent_id":1092070857,
     "wof:placetype":"locality",

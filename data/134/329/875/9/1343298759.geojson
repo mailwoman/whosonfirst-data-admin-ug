@@ -27,6 +27,12 @@
     "lbl:bbox":"34.31128,0.79297,34.35128,0.83297",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8246384516136: \"fb656a1b-5348-46e2-bfa5-c8916e33ed95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11433340
+        "gn:id":11433340,
+        "ovtr:id":"fb656a1b-5348-46e2-bfa5-c8916e33ed95"
     },
     "wof:country":"UG",
     "wof:geomhash":"bf55db444059c022a98038131062a4ed",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343298759,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buwambwasoyi",
     "wof:parent_id":1092068753,
     "wof:placetype":"locality",

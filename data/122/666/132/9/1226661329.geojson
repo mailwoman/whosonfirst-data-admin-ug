@@ -29,6 +29,12 @@
     "lbl:bbox":"31.72337,3.45464,31.76337,3.49464",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8171239702681: \"28f38d60-6836-4947-a8b4-22e3ff1d5ef9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8140870
+        "gn:id":8140870,
+        "ovtr:id":"28f38d60-6836-4947-a8b4-22e3ff1d5ef9"
     },
     "wof:country":"UG",
     "wof:geomhash":"a394b818a328b672396d7901d48187d0",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226661329,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolamairo",
     "wof:parent_id":1092070471,
     "wof:placetype":"locality",

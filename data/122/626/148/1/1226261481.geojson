@@ -29,6 +29,12 @@
     "lbl:bbox":"33.46761,3.33991,33.50761,3.37991",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8848441562759: \"f3072279-45d4-41c6-8370-33fd306468ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8694079
+        "gn:id":8694079,
+        "ovtr:id":"f3072279-45d4-41c6-8370-33fd306468ac"
     },
     "wof:country":"UG",
     "wof:geomhash":"3d34d24a71addd2059c319b1df2d462f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226261481,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agoromin",
     "wof:parent_id":1092070355,
     "wof:placetype":"locality",

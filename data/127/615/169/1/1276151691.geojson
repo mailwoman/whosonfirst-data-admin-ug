@@ -27,6 +27,12 @@
     "lbl:bbox":"33.78257,0.91664,33.82257,0.95664",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8922011653025: \"53766b91-edcc-4fdb-a5ad-1c32d05c1eb8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11429824
+        "gn:id":11429824,
+        "ovtr:id":"53766b91-edcc-4fdb-a5ad-1c32d05c1eb8"
     },
     "wof:country":"UG",
     "wof:geomhash":"8f47deb4754c1d4d2b784f6457504a48",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276151691,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buhadiyo",
     "wof:parent_id":1092069677,
     "wof:placetype":"locality",

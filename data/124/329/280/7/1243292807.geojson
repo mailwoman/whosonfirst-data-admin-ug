@@ -29,6 +29,12 @@
     "lbl:bbox":"32.48407,0.40469,32.52407,0.44469",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382861365049: \"9867b16c-e515-421b-b00c-c4428282a38b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11356971
+        "gn:id":11356971,
+        "ovtr:id":"9867b16c-e515-421b-b00c-c4428282a38b"
     },
     "wof:country":"UG",
     "wof:geomhash":"ecde633dcc130b28b8f0396fbf1d978e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243292807,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Najemba",
     "wof:parent_id":1092074461,
     "wof:placetype":"locality",

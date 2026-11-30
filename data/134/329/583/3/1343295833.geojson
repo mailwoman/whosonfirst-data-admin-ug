@@ -29,6 +29,12 @@
     "lbl:bbox":"30.09667,0.38,30.13667,0.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8841931199516: \"7f8b2c20-8f1a-4ab8-96b6-09bc2d7d795b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":234490
+        "gn:id":234490,
+        "ovtr:id":"7f8b2c20-8f1a-4ab8-96b6-09bc2d7d795b"
     },
     "wof:country":"UG",
     "wof:geomhash":"60c56f4d219a4e3c8683422ad182d8d6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343295833,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buhuhra",
     "wof:parent_id":1092069895,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"33.92473,0.78556,33.96473,0.82556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8257185355631: \"01110497-6bd6-44da-85eb-f8e4e1e7227f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11429946
+        "gn:id":11429946,
+        "ovtr:id":"01110497-6bd6-44da-85eb-f8e4e1e7227f"
     },
     "wof:country":"UG",
     "wof:geomhash":"5e7a5d7fb0d0260a075539e479c0fd1a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293622741,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nyambulie",
     "wof:parent_id":1092074289,
     "wof:placetype":"locality",

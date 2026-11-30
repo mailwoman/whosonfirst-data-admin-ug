@@ -27,6 +27,12 @@
     "lbl:bbox":"33.21476,0.83084,33.25476,0.87084",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8503106830752: \"9e7bfba2-8564-4c22-98c5-2deed806d984\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11552983
+        "gn:id":11552983,
+        "ovtr:id":"9e7bfba2-8564-4c22-98c5-2deed806d984"
     },
     "wof:country":"UG",
     "wof:geomhash":"80683f149187f3eb83cff631bc408659",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360121065,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buwongolia",
     "wof:parent_id":1092068917,
     "wof:placetype":"locality",

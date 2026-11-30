@@ -27,6 +27,12 @@
     "lbl:bbox":"33.46514,0.68323,33.50514,0.72323",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8235476214565: \"3f5f565f-1dfc-417e-b411-44359a60417f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11553544
+        "gn:id":11553544,
+        "ovtr:id":"3f5f565f-1dfc-417e-b411-44359a60417f"
     },
     "wof:country":"UG",
     "wof:geomhash":"47187663464eeed9168293380731e22c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209745851,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nabikote",
     "wof:parent_id":1092071603,
     "wof:placetype":"locality",

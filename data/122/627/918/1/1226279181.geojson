@@ -29,6 +29,12 @@
     "lbl:bbox":"30.01333,-0.68667,30.05333,-0.64667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8055783840135: \"c5a167b5-d4d4-4328-ae29-c89b4f3874c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":230484
+        "gn:id":230484,
+        "ovtr:id":"c5a167b5-d4d4-4328-ae29-c89b4f3874c6"
     },
     "wof:country":"UG",
     "wof:geomhash":"8e3b7c95af196fa5196934526345de4d",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226279181,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyalugaba",
     "wof:parent_id":1092073753,
     "wof:placetype":"locality",

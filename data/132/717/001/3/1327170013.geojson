@@ -27,6 +27,12 @@
     "lbl:bbox":"33.60544,0.57183,33.64544,0.61183",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8174565275318: \"e39603ed-428f-423e-be01-ff27d8eb9f1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11429761
+        "gn:id":11429761,
+        "ovtr:id":"e39603ed-428f-423e-be01-ff27d8eb9f1d"
     },
     "wof:country":"UG",
     "wof:geomhash":"2b9cd10e616d0b88ac011cce81176200",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327170013,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bumpingo",
     "wof:parent_id":1092069033,
     "wof:placetype":"locality",

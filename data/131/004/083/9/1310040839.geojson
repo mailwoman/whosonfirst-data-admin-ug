@@ -27,6 +27,12 @@
     "lbl:bbox":"30.33149,0.53994,30.37149,0.57994",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8657477848742: \"d0a19a3a-846a-4614-b51e-974918d0ed89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11402527
+        "gn:id":11402527,
+        "ovtr:id":"d0a19a3a-846a-4614-b51e-974918d0ed89"
     },
     "wof:country":"UG",
     "wof:geomhash":"012a12fc94f20fe23bbe35cf676637a2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310040839,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kanyawara",
     "wof:parent_id":1092069721,
     "wof:placetype":"locality",

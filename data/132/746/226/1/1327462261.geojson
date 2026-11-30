@@ -27,6 +27,12 @@
     "lbl:bbox":"34.2108,0.93159,34.2508,0.97159",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8225747959674: \"8deeada3-bb30-4440-bfdb-fd1a3fb0decf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11433468
+        "gn:id":11433468,
+        "ovtr:id":"8deeada3-bb30-4440-bfdb-fd1a3fb0decf"
     },
     "wof:country":"UG",
     "wof:geomhash":"45c32054c2c8cd16c675457af2810f6f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327462261,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Butsesoli",
     "wof:parent_id":1092069563,
     "wof:placetype":"locality",

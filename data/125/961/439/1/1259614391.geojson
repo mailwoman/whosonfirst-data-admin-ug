@@ -27,6 +27,12 @@
     "lbl:bbox":"33.68463,0.81905,33.72463,0.85905",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612105125875: \"1b506d98-5735-4c58-bfd6-0f0dc2466371\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11430080
+        "gn:id":11430080,
+        "ovtr:id":"1b506d98-5735-4c58-bfd6-0f0dc2466371"
     },
     "wof:country":"UG",
     "wof:geomhash":"fadb0c20aa384039408a34a21a8b406b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259614391,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nakalokwe",
     "wof:parent_id":1092069849,
     "wof:placetype":"locality",

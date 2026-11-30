@@ -29,6 +29,12 @@
     "lbl:bbox":"29.56333,-1.15333,29.60333,-1.11333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8762743886399: \"8022b87d-8dfd-439e-9627-678510840613\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":227439
+        "gn:id":227439,
+        "ovtr:id":"8022b87d-8dfd-439e-9627-678510840613"
     },
     "wof:country":"UG",
     "wof:geomhash":"d5e3d4382fc8f7f254d9ff31a5d6187c",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1243300583,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nyalutembe",
     "wof:parent_id":-4,
     "wof:placetype":"locality",

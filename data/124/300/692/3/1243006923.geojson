@@ -27,6 +27,12 @@
     "lbl:bbox":"33.13863,0.9134,33.17863,0.9534",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644184434164: \"ff7a6709-82c5-41e9-9f90-d94e898dfa19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11552884
+        "gn:id":11552884,
+        "ovtr:id":"ff7a6709-82c5-41e9-9f90-d94e898dfa19"
     },
     "wof:country":"UG",
     "wof:geomhash":"a413a68746c16292f43c3b9d367e0c55",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243006923,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bukatambula",
     "wof:parent_id":1092068917,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"33.83,1.39667,33.87,1.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679990665496: \"ec69b019-a8c5-4197-9fe3-16eb11a6dc5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":232196
+        "gn:id":232196,
+        "ovtr:id":"ec69b019-a8c5-4197-9fe3-16eb11a6dc5b"
     },
     "wof:country":"UG",
     "wof:geomhash":"6d52ac653c52a1e223214761484918eb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326466513,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karapata",
     "wof:parent_id":1092071937,
     "wof:placetype":"locality",

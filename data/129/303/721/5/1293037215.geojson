@@ -29,6 +29,12 @@
     "lbl:bbox":"31.045,-0.74306,31.085,-0.70306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251222671494: \"43a29b3d-baac-4421-9996-59cefc73dc83\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":228555
+        "gn:id":228555,
+        "ovtr:id":"43a29b3d-baac-4421-9996-59cefc73dc83"
     },
     "wof:country":"UG",
     "wof:geomhash":"e804a2a6550a25edea87da70ae3beaa8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293037215,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nabubare",
     "wof:parent_id":1092069267,
     "wof:placetype":"locality",

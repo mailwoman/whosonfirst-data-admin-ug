@@ -27,6 +27,12 @@
     "lbl:bbox":"32.34578,0.2297,32.38578,0.2697",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8584296105128: \"010941af-f6c1-46d1-95ca-9fc8d0597755\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11551993
+        "gn:id":11551993,
+        "ovtr:id":"010941af-f6c1-46d1-95ca-9fc8d0597755"
     },
     "wof:country":"UG",
     "wof:geomhash":"0e9e9cf2693fbd037e85a258941db9f5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1292934749,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyambizzi",
     "wof:parent_id":1092072705,
     "wof:placetype":"locality",

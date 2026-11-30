@@ -27,6 +27,12 @@
     "lbl:bbox":"34.29184,0.90661,34.33184,0.94661",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8610150168603: \"9d9a70b2-c592-4bb3-8b03-1d336f12eb4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11433159
+        "gn:id":11433159,
+        "ovtr:id":"9d9a70b2-c592-4bb3-8b03-1d336f12eb4c"
     },
     "wof:country":"UG",
     "wof:geomhash":"b5ba155f9b25d802f0ac0f887b8687c2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327364941,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sikhomosi",
     "wof:parent_id":1092068753,
     "wof:placetype":"locality",

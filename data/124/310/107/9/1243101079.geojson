@@ -29,6 +29,12 @@
     "lbl:bbox":"33.1981,0.5387,33.2381,0.5787",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8329387729583: \"d8472cf7-7cde-44e1-a39e-1a350ce565b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":228719
+        "gn:id":228719,
+        "ovtr:id":"d8472cf7-7cde-44e1-a39e-1a350ce565b7"
     },
     "wof:country":"UG",
     "wof:geomhash":"d5550cab3187ca9537a078bb6696a627",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243101079,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mutaibusibe",
     "wof:parent_id":1092071019,
     "wof:placetype":"locality",

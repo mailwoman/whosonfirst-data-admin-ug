@@ -27,6 +27,12 @@
     "lbl:bbox":"33.1257,0.74892,33.1657,0.78892",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8335354731984: \"e9e456d0-7070-487c-b589-76120d1ded32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11552976
+        "gn:id":11552976,
+        "ovtr:id":"e9e456d0-7070-487c-b589-76120d1ded32"
     },
     "wof:country":"UG",
     "wof:geomhash":"0133dbb4bf940c678b6c1b660cb3c8bc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343696655,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buwaguma",
     "wof:parent_id":1092070253,
     "wof:placetype":"locality",

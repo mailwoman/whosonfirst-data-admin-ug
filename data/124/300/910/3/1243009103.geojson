@@ -27,6 +27,12 @@
     "lbl:bbox":"33.09926,0.94438,33.13926,0.98438",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8090065907557: \"385d1b86-7000-4512-941d-bb5b0419a9a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11553110
+        "gn:id":11553110,
+        "ovtr:id":"385d1b86-7000-4512-941d-bb5b0419a9a8"
     },
     "wof:country":"UG",
     "wof:geomhash":"b96eca2c837dbeba0740e3879094a768",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243009103,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiwolela",
     "wof:parent_id":1092068917,
     "wof:placetype":"locality",

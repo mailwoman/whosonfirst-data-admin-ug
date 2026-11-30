@@ -29,6 +29,12 @@
     "lbl:bbox":"31.82889,-0.20056,31.86889,-0.16056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261659271302: \"cdf248a5-f2c0-4643-9683-1c9e64623bac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":234345
+        "gn:id":234345,
+        "ovtr:id":"cdf248a5-f2c0-4643-9683-1c9e64623bac"
     },
     "wof:country":"UG",
     "wof:geomhash":"d5acc6693f8b237b9fa3ecbb36fc02bb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259714829,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bukulula",
     "wof:parent_id":1092071167,
     "wof:placetype":"locality",

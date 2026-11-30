@@ -29,6 +29,12 @@
     "lbl:bbox":"32.58053,0.40391,32.62053,0.44391",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8225075788112: \"650817df-1f0b-42d5-8841-a673830a9d11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11356944
+        "gn:id":11356944,
+        "ovtr:id":"650817df-1f0b-42d5-8841-a673830a9d11"
     },
     "wof:country":"UG",
     "wof:geomhash":"64c217b55ab4db33eaf30f4641c06195",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360215485,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wampewo",
     "wof:parent_id":1092072041,
     "wof:placetype":"locality",

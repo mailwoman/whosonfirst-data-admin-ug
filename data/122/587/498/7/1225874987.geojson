@@ -30,6 +30,12 @@
     "lbl:bbox":"30.09333,-0.47139,30.13333,-0.43139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8357209517514: \"0d298841-5315-414c-95a8-f8c2a7674d83\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":230476
+        "gn:id":230476,
+        "ovtr:id":"0d298841-5315-414c-95a8-f8c2a7674d83"
     },
     "wof:country":"UG",
     "wof:geomhash":"c13ad9ab8ca0212473ec52f08a8dc024",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1225874987,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyamahungu",
     "wof:parent_id":1092070703,
     "wof:placetype":"locality",

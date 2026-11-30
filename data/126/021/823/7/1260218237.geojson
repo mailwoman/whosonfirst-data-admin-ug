@@ -27,6 +27,12 @@
     "lbl:bbox":"34.33289,0.91618,34.37289,0.95618",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678890538385: \"620ebe15-d6a8-400e-8590-9d2a5f45a2d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11433180
+        "gn:id":11433180,
+        "ovtr:id":"620ebe15-d6a8-400e-8590-9d2a5f45a2d3"
     },
     "wof:country":"UG",
     "wof:geomhash":"2a40d3316a3741abb8ef9b1ba4a8229a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260218237,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Busambatsa",
     "wof:parent_id":1092068753,
     "wof:placetype":"locality",

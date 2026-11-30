@@ -29,6 +29,12 @@
     "lbl:bbox":"33.28786,0.4467,33.32786,0.4867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8283494411012: \"cb903f3b-30d7-4c44-a90b-0f68e3ddd296\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11356374
+        "gn:id":11356374,
+        "ovtr:id":"cb903f3b-30d7-4c44-a90b-0f68e3ddd296"
     },
     "wof:country":"UG",
     "wof:geomhash":"0f23435cfb9df68607d0db0e281b3f22",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360016069,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ntinkalu",
     "wof:parent_id":1092069607,
     "wof:placetype":"locality",

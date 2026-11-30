@@ -29,6 +29,12 @@
     "lbl:bbox":"33.94078,0.43654,33.98078,0.47654",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8434123908489: \"de05a3a4-934d-4275-b623-e72454e1f2f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11259244
+        "gn:id":11259244,
+        "ovtr:id":"de05a3a4-934d-4275-b623-e72454e1f2f9"
     },
     "wof:country":"UG",
     "wof:geomhash":"90e81ac6fba02d61f02756a0d443e95b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293723259,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nabakhasi",
     "wof:parent_id":1092073897,
     "wof:placetype":"locality",

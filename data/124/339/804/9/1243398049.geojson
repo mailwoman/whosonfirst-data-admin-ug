@@ -29,6 +29,12 @@
     "lbl:bbox":"31.18639,-0.4925,31.22639,-0.4525",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764396419895: \"c5c6c598-ee48-4a0c-bc74-10010a29e2a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":232403
+        "gn:id":232403,
+        "ovtr:id":"c5c6c598-ee48-4a0c-bc74-10010a29e2a0"
     },
     "wof:country":"UG",
     "wof:geomhash":"bdfbc7881e0649b3ce63933b397283f4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243398049,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamulaba",
     "wof:parent_id":1092071897,
     "wof:placetype":"locality",

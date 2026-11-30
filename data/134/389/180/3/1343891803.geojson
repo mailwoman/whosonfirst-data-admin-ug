@@ -27,6 +27,12 @@
     "lbl:bbox":"33.70093,0.70194,33.74093,0.74194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8308939335890: \"92140aa4-ac0f-47b5-85de-4c7b9e17a8d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11430117
+        "gn:id":11430117,
+        "ovtr:id":"92140aa4-ac0f-47b5-85de-4c7b9e17a8d5"
     },
     "wof:country":"UG",
     "wof:geomhash":"ee920f6e03c7f15b2e86d7aae9039aa4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343891803,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Butogoli",
     "wof:parent_id":1092069849,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"32.67685,0.4733,32.71685,0.5133",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8446274839254: \"d5f88750-637b-4d69-9b53-8afe6363b0e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11356882
+        "gn:id":11356882,
+        "ovtr:id":"d5f88750-637b-4d69-9b53-8afe6363b0e3"
     },
     "wof:country":"UG",
     "wof:geomhash":"63d1e9c6b7457ae51f09c72cbb725c95",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276473433,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bamutakude",
     "wof:parent_id":1092072911,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"32.49393,0.15471,32.53393,0.19471",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506505616750: \"21f87f3c-9ca4-437c-9422-4288a2ffd025\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11357514
+        "gn:id":11357514,
+        "ovtr:id":"21f87f3c-9ca4-437c-9422-4288a2ffd025"
     },
     "wof:country":"UG",
     "wof:geomhash":"15480e0a71bc5d539102a55582167387",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226579491,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiryamuli-Kilumba",
     "wof:parent_id":1092074461,
     "wof:placetype":"locality",

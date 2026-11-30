@@ -29,6 +29,12 @@
     "lbl:bbox":"32.94656,0.36335,32.98656,0.40335",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8451499066740: \"0b5466a0-4a42-42b9-be3e-f801ee5c9db8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11357262
+        "gn:id":11357262,
+        "ovtr:id":"0b5466a0-4a42-42b9-be3e-f801ee5c9db8"
     },
     "wof:country":"UG",
     "wof:geomhash":"002efdd47e0a4c0c63d6ade6f01414ce",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343989397,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulyantente",
     "wof:parent_id":1092069145,
     "wof:placetype":"locality",

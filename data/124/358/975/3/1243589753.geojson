@@ -27,6 +27,12 @@
     "lbl:bbox":"32.02758,-0.01377,32.06758,0.02623",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8606190851802: \"aa7483a2-977f-48c3-a90c-d402383b05d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11552332
+        "gn:id":11552332,
+        "ovtr:id":"aa7483a2-977f-48c3-a90c-d402383b05d0"
     },
     "wof:country":"UG",
     "wof:geomhash":"5a42973a2e09e5d6847fc083ceef8a69",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243589753,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kikomanzi",
     "wof:parent_id":1092072705,
     "wof:placetype":"locality",

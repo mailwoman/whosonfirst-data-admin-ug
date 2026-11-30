@@ -29,6 +29,12 @@
     "lbl:bbox":"30.86333,0.11333,30.90333,0.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8720369303202: \"c9761315-f7d7-4ff0-a78a-34c35152ae93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":234743
+        "gn:id":234743,
+        "ovtr:id":"c9761315-f7d7-4ff0-a78a-34c35152ae93"
     },
     "wof:country":"UG",
     "wof:geomhash":"7aac31d6d919e1d76c790ab6fb6e0bac",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293326373,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bisyoro",
     "wof:parent_id":1092071473,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"30.06333,-0.53667,30.10333,-0.49667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398460784753: \"958ef830-a48a-42f6-b656-3b292e2f4415\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":227343
+        "gn:id":227343,
+        "ovtr:id":"958ef830-a48a-42f6-b656-3b292e2f4415"
     },
     "wof:country":"UG",
     "wof:geomhash":"d435f0d31db2261ff6f6646da1513a29",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209752093,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nyarutoma",
     "wof:parent_id":1092070703,
     "wof:placetype":"locality",

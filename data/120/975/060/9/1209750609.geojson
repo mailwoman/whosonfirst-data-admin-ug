@@ -27,6 +27,12 @@
     "lbl:bbox":"33.99152,0.9078,34.03152,0.9478",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796453612103: \"4686c070-943f-4dde-983a-c180a53e058e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11433664
+        "gn:id":11433664,
+        "ovtr:id":"4686c070-943f-4dde-983a-c180a53e058e"
     },
     "wof:country":"UG",
     "wof:geomhash":"047162d00472d188788fab4da17f84e2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209750609,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Namihere",
     "wof:parent_id":1092069677,
     "wof:placetype":"locality",

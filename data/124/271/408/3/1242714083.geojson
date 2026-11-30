@@ -29,6 +29,12 @@
     "lbl:bbox":"33.35546,0.47069,33.39546,0.51069",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8320727000639: \"bdfb0527-d108-4bc8-8d64-c988b36edb39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11356385
+        "gn:id":11356385,
+        "ovtr:id":"bdfb0527-d108-4bc8-8d64-c988b36edb39"
     },
     "wof:country":"UG",
     "wof:geomhash":"67d3551746e36711eec98f004f1156cf",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242714083,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Namugera",
     "wof:parent_id":1092069607,
     "wof:placetype":"locality",

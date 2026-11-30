@@ -29,6 +29,12 @@
     "lbl:bbox":"33.71333,1.21333,33.75333,1.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8277858770822: \"bf2d9bb9-9c2a-45c3-bb0a-2dc8e0a4585b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":229347
+        "gn:id":229347,
+        "ovtr:id":"bf2d9bb9-9c2a-45c3-bb0a-2dc8e0a4585b"
     },
     "wof:country":"UG",
     "wof:geomhash":"8b0e42180fb89329d1689aab2077df82",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293622815,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matakojo",
     "wof:parent_id":1092073523,
     "wof:placetype":"locality",

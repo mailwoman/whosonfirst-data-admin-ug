@@ -27,6 +27,12 @@
     "lbl:bbox":"34.3477,0.921,34.3877,0.961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754337312493: \"5bb0bf39-1995-4238-bb64-df21494c1ee8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11433102
+        "gn:id":11433102,
+        "ovtr:id":"5bb0bf39-1995-4238-bb64-df21494c1ee8"
     },
     "wof:country":"UG",
     "wof:geomhash":"15601ecf0b32878ec7163267d3fb93de",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360219703,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buttingu",
     "wof:parent_id":1092068753,
     "wof:placetype":"locality",

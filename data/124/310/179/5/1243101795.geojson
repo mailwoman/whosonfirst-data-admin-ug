@@ -27,6 +27,12 @@
     "lbl:bbox":"33.48505,0.54056,33.52505,0.58056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8844394734019: \"77e08dcd-6dd0-45cb-a955-76ff3a6635e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11429692
+        "gn:id":11429692,
+        "ovtr:id":"77e08dcd-6dd0-45cb-a955-76ff3a6635e2"
     },
     "wof:country":"UG",
     "wof:geomhash":"96dca3327b7d02c1495ecf671d149179",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243101795,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Namirale",
     "wof:parent_id":1092071603,
     "wof:placetype":"locality",

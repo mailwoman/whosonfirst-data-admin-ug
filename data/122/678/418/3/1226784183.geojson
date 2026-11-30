@@ -27,6 +27,12 @@
     "lbl:bbox":"32.14478,0.03618,32.18478,0.07618",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772409211374: \"4a9010a7-2f28-4c81-846e-7179f9d2b712\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11552384
+        "gn:id":11552384,
+        "ovtr:id":"4a9010a7-2f28-4c81-846e-7179f9d2b712"
     },
     "wof:country":"UG",
     "wof:geomhash":"7814095a73d01afb618dc97b0aacfda0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226784183,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Namayuki",
     "wof:parent_id":1092072705,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"33.16781,0.96324,33.20781,1.00324",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8692946781564: \"6b2779d9-4aa6-4e7a-b56e-83e44e8727b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11553084
+        "gn:id":11553084,
+        "ovtr:id":"6b2779d9-4aa6-4e7a-b56e-83e44e8727b5"
     },
     "wof:country":"UG",
     "wof:geomhash":"aa5d4771a16e35a743442e8b3ea61c7c",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209449747,
-    "wof:lastmodified":1566595243,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bunakabuko",
     "wof:parent_id":85632625,
     "wof:placetype":"locality",

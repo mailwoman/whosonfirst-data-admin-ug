@@ -30,6 +30,12 @@
     "lbl:bbox":"30.06469,-0.31506,30.10469,-0.27506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8709831743176: \"deb2d8e1-4527-45b9-a3a5-c07179ccd792\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8714212
+        "gn:id":8714212,
+        "ovtr:id":"deb2d8e1-4527-45b9-a3a5-c07179ccd792"
     },
     "wof:country":"UG",
     "wof:geomhash":"b4a5f58b68cc5530aca75d74a07eb5c6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326964521,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mushumba",
     "wof:parent_id":1092074343,
     "wof:placetype":"locality",

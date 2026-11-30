@@ -27,6 +27,12 @@
     "lbl:bbox":"33.8405,0.87213,33.8805,0.91213",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8917581700924: \"89824114-2584-4bab-ab61-d592ae8e7939\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11429839
+        "gn:id":11429839,
+        "ovtr:id":"89824114-2584-4bab-ab61-d592ae8e7939"
     },
     "wof:country":"UG",
     "wof:geomhash":"cd146954ae63cee8f1499b3d797dc426",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259513733,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bubinge",
     "wof:parent_id":1092069677,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"32.41333,0.01333,32.45333,0.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994475001718: \"e8bd241f-2d42-4016-b1c5-6169ea712d2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":234396
+        "gn:id":234396,
+        "ovtr:id":"e8bd241f-2d42-4016-b1c5-6169ea712d2f"
     },
     "wof:country":"UG",
     "wof:geomhash":"85b285bd0a7c014c986a7fb63dc14fb4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259514437,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bukiberu",
     "wof:parent_id":1092070523,
     "wof:placetype":"locality",

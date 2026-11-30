@@ -27,6 +27,12 @@
     "lbl:bbox":"31.99213,0.14744,32.03213,0.18744",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8989028897693: \"03adefd7-1c52-4a32-99c1-488091356df7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11552416
+        "gn:id":11552416,
+        "ovtr:id":"03adefd7-1c52-4a32-99c1-488091356df7"
     },
     "wof:country":"UG",
     "wof:geomhash":"bee13442f02e140818a83d9571bd5b4a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225978339,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngeribalya",
     "wof:parent_id":1092070589,
     "wof:placetype":"locality",

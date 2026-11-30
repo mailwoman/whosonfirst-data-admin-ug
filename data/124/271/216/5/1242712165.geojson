@@ -29,6 +29,12 @@
     "lbl:bbox":"30.44667,0.38,30.48667,0.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845855585938: \"d75aac1f-3e16-449a-b8d5-4cf7b9efc4cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":234056
+        "gn:id":234056,
+        "ovtr:id":"d75aac1f-3e16-449a-b8d5-4cf7b9efc4cc"
     },
     "wof:country":"UG",
     "wof:geomhash":"eb4bf21a494ad2977b9da3a623178604",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242712165,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Busiriva",
     "wof:parent_id":421202527,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"32.48156,0.39563,32.52156,0.43563",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8103521041119: \"0ea8b855-ae99-4bec-81a7-4b6718f0153a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11356972
+        "gn:id":11356972,
+        "ovtr:id":"0ea8b855-ae99-4bec-81a7-4b6718f0153a"
     },
     "wof:country":"UG",
     "wof:geomhash":"685261acf481ad8b218a2dca85f3aa92",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293136433,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kasengeje",
     "wof:parent_id":1092074461,
     "wof:placetype":"locality",

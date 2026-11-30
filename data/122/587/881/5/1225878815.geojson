@@ -29,6 +29,12 @@
     "lbl:bbox":"32.77982,0.23194,32.81982,0.27194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8880811481430: \"c92bf16b-de98-4776-a087-e335053ff397\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11357418
+        "gn:id":11357418,
+        "ovtr:id":"c92bf16b-de98-4776-a087-e335053ff397"
     },
     "wof:country":"UG",
     "wof:geomhash":"ab63333e03dc8811dbc178ccb09a68ee",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225878815,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ntumusi",
     "wof:parent_id":1092072911,
     "wof:placetype":"locality",

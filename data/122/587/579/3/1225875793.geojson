@@ -27,6 +27,12 @@
     "lbl:bbox":"30.45085,0.6501,30.49085,0.6901",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611804663013: \"0e515d40-f46c-420b-872e-f120ccfc3f6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11402348
+        "gn:id":11402348,
+        "ovtr:id":"0e515d40-f46c-420b-872e-f120ccfc3f6a"
     },
     "wof:country":"UG",
     "wof:geomhash":"c4ae09f7d0e0300d874606787cc1da9a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225875793,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nyanjatagera",
     "wof:parent_id":1092072955,
     "wof:placetype":"locality",

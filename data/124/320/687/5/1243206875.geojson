@@ -29,6 +29,12 @@
     "lbl:bbox":"34.34471,0.97279,34.38471,1.01279",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8642815938046: \"e925add1-2f1f-49b6-a1a4-5e1ae9c2b94b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8629797
+        "gn:id":8629797,
+        "ovtr:id":"e925add1-2f1f-49b6-a1a4-5e1ae9c2b94b"
     },
     "wof:country":"UG",
     "wof:geomhash":"a1b84da05b3f83e4977e6717b4822537",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243206875,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buwagiyu",
     "wof:parent_id":1092072481,
     "wof:placetype":"locality",

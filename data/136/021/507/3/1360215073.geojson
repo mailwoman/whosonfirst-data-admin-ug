@@ -27,6 +27,12 @@
     "lbl:bbox":"34.38865,0.86805,34.42865,0.90805",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8719984807718: \"fe646b3b-b0e3-4abd-b23b-6037c02bb4de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11433197
+        "gn:id":11433197,
+        "ovtr:id":"fe646b3b-b0e3-4abd-b23b-6037c02bb4de"
     },
     "wof:country":"UG",
     "wof:geomhash":"b99399c6b917ff4c6bbf190384dd42df",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360215073,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buwambwa",
     "wof:parent_id":1092068753,
     "wof:placetype":"locality",

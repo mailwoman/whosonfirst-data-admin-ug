@@ -29,6 +29,12 @@
     "lbl:bbox":"33.11488,0.32926,33.15488,0.36926",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8346143972093: \"fa6ba37d-2009-4e51-a126-0066925cf91e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11356653
+        "gn:id":11356653,
+        "ovtr:id":"fa6ba37d-2009-4e51-a126-0066925cf91e"
     },
     "wof:country":"UG",
     "wof:geomhash":"84fd6f3e6c2195abeb8b3173a16f0cfb",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343797241,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mbabirere",
     "wof:parent_id":1092069145,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"30.11333,-1.05333,30.15333,-1.01333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8680296810437: \"6bd04086-1fe2-497e-b60c-b2c7917444b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":232908
+        "gn:id":232908,
+        "ovtr:id":"6bd04086-1fe2-497e-b60c-b2c7917444b2"
     },
     "wof:country":"UG",
     "wof:geomhash":"6e2a919d56ad912be74b5b131020311e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1210053241,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kacherere",
     "wof:parent_id":1092073825,
     "wof:placetype":"locality",

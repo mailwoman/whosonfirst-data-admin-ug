@@ -29,6 +29,12 @@
     "lbl:bbox":"31.36333,0.58,31.40333,0.62",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8219273402274: \"30afde19-51dd-453a-9008-1d9d76ce397f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":232927
+        "gn:id":232927,
+        "ovtr:id":"30afde19-51dd-453a-9008-1d9d76ce397f"
     },
     "wof:country":"UG",
     "wof:geomhash":"0baf44b2883bdf35c9eb7af0d884092a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226680969,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabutende",
     "wof:parent_id":1092070137,
     "wof:placetype":"locality",

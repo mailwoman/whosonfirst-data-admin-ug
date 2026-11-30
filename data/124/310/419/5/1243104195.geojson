@@ -29,6 +29,12 @@
     "lbl:bbox":"33.25354,1.63395,33.29354,1.67395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8371116799485: \"ffa99911-a56e-481d-87d1-91757e0f8cb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":228152
+        "gn:id":228152,
+        "ovtr:id":"ffa99911-a56e-481d-87d1-91757e0f8cb0"
     },
     "wof:country":"UG",
     "wof:geomhash":"e30ec7dfc09c2332e12e529d069171bf",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243104195,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nampyanga",
     "wof:parent_id":1092071127,
     "wof:placetype":"locality",

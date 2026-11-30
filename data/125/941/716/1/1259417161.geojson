@@ -29,6 +29,12 @@
     "lbl:bbox":"33.89297,0.26367,33.93297,0.30367",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8568362570018: \"5bcaf0dc-d3ca-4e75-9241-0eb7bb844418\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11259418
+        "gn:id":11259418,
+        "ovtr:id":"5bcaf0dc-d3ca-4e75-9241-0eb7bb844418"
     },
     "wof:country":"UG",
     "wof:geomhash":"e8eb40e590c7755b21b9c449c6dfc4d6",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259417161,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sibodohi",
     "wof:parent_id":1092073897,
     "wof:placetype":"locality",

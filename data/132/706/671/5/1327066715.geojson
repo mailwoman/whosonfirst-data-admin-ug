@@ -27,6 +27,12 @@
     "lbl:bbox":"34.22883,0.96898,34.26883,1.00898",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311750447769: \"1fff95a7-ab47-45fc-9f03-9197ca4bdeef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11433463
+        "gn:id":11433463,
+        "ovtr:id":"1fff95a7-ab47-45fc-9f03-9197ca4bdeef"
     },
     "wof:country":"UG",
     "wof:geomhash":"8c77911a37907ac96dc9f3b345fe9aa9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327066715,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bwikhonje",
     "wof:parent_id":1092069563,
     "wof:placetype":"locality",

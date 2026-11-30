@@ -27,6 +27,12 @@
     "lbl:bbox":"33.52012,0.62223,33.56012,0.66223",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8535289888230: \"280920c8-326b-48a8-9a31-60fc1cbed54c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11429741
+        "gn:id":11429741,
+        "ovtr:id":"280920c8-326b-48a8-9a31-60fc1cbed54c"
     },
     "wof:country":"UG",
     "wof:geomhash":"db76f93f48aa38eeea2d4828d46e036a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293037081,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bukoboli",
     "wof:parent_id":1092071603,
     "wof:placetype":"locality",

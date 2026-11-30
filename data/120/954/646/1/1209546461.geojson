@@ -29,6 +29,12 @@
     "lbl:bbox":"31.58,1.29667,31.62,1.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8636230836124: \"5596360b-bd11-4386-b940-ca949aea2d27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":231356
+        "gn:id":231356,
+        "ovtr:id":"5596360b-bd11-4386-b940-ca949aea2d27"
     },
     "wof:country":"UG",
     "wof:geomhash":"27367830c8928db1f1148a7251be8bb1",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209546461,
-    "wof:lastmodified":1566595146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kijogojo",
     "wof:parent_id":85632625,
     "wof:placetype":"locality",

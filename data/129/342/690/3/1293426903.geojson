@@ -29,6 +29,12 @@
     "lbl:bbox":"33.07653,0.32875,33.11653,0.36875",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398557843864: \"b9197dc3-1020-4e97-8f79-f11896bb1a63\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11356643
+        "gn:id":11356643,
+        "ovtr:id":"b9197dc3-1020-4e97-8f79-f11896bb1a63"
     },
     "wof:country":"UG",
     "wof:geomhash":"cc7a9d63a95c359f2b50ed691007c363",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293426903,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bukologo",
     "wof:parent_id":1092069145,
     "wof:placetype":"locality",

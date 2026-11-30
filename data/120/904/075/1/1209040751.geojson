@@ -29,6 +29,12 @@
     "lbl:bbox":"33.70034,1.79051,33.74034,1.83051",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388818174524: \"b72d8794-fb19-489b-9764-a77ace8cfacc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":234949
+        "gn:id":234949,
+        "ovtr:id":"b72d8794-fb19-489b-9764-a77ace8cfacc"
     },
     "wof:country":"UG",
     "wof:geomhash":"bee4b6a27737e0379bfb3052f96b51c8",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209040751,
-    "wof:lastmodified":1566595217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Awaliwali",
     "wof:parent_id":85632625,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"30.40211,0.65102,30.44211,0.69102",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8743899270873: \"f9b23fe3-9036-41f6-81f4-63e97b3f470c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11402337
+        "gn:id":11402337,
+        "ovtr:id":"f9b23fe3-9036-41f6-81f4-63e97b3f470c"
     },
     "wof:country":"UG",
     "wof:geomhash":"f98fca9acf1cdd16f191a70085d3e288",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260110657,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nyabutojo",
     "wof:parent_id":1092072955,
     "wof:placetype":"locality",

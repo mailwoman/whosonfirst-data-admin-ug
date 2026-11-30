@@ -27,6 +27,12 @@
     "lbl:bbox":"34.00863,0.63802,34.04863,0.67802",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341255470941: \"70612c2d-edce-4974-8688-1313a4eb3947\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11432897
+        "gn:id":11432897,
+        "ovtr:id":"70612c2d-edce-4974-8688-1313a4eb3947"
     },
     "wof:country":"UG",
     "wof:geomhash":"caf44d4cabf8b5bf32a5a63f2134415a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293235295,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amori-Powino",
     "wof:parent_id":1092074289,
     "wof:placetype":"locality",

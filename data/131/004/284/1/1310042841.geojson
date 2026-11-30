@@ -27,6 +27,12 @@
     "lbl:bbox":"32.9972,0.8376,33.0372,0.8776",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221233203101: \"62f7a517-db6d-41f1-aae3-16e828a9b3b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11553041
+        "gn:id":11553041,
+        "ovtr:id":"62f7a517-db6d-41f1-aae3-16e828a9b3b0"
     },
     "wof:country":"UG",
     "wof:geomhash":"01031c41e4feeb4e505b05808845cba9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310042841,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nawampiti",
     "wof:parent_id":1092070253,
     "wof:placetype":"locality",

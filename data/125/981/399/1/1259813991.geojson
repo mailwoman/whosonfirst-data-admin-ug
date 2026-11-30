@@ -29,6 +29,12 @@
     "lbl:bbox":"33.13158,0.39645,33.17158,0.43645",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8394676095235: \"395f8e56-c5b5-4b0e-b57b-413f90b017cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11356572
+        "gn:id":11356572,
+        "ovtr:id":"395f8e56-c5b5-4b0e-b57b-413f90b017cb"
     },
     "wof:country":"UG",
     "wof:geomhash":"4719f0ed48826cd8c8152f0ae0cf04cb",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259813991,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nakibizzi",
     "wof:parent_id":1092069145,
     "wof:placetype":"locality",

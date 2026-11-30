@@ -27,6 +27,12 @@
     "lbl:bbox":"32.43505,0.18246,32.47505,0.22246",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8977429394293: \"304460d7-d34f-4e1d-b61f-6b7cf484f499\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11552666
+        "gn:id":11552666,
+        "ovtr:id":"304460d7-d34f-4e1d-b61f-6b7cf484f499"
     },
     "wof:country":"UG",
     "wof:geomhash":"b9a50f0992099b180c3cc22acfdf73d5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276151689,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mpumudde",
     "wof:parent_id":1092074461,
     "wof:placetype":"locality",

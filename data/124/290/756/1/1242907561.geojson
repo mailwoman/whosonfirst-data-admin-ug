@@ -27,6 +27,12 @@
     "lbl:bbox":"30.14599,0.53621,30.18599,0.57621",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733503129122: \"0f027dc2-543f-4daf-8e57-598930e13fb1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11401987
+        "gn:id":11401987,
+        "ovtr:id":"0f027dc2-543f-4daf-8e57-598930e13fb1"
     },
     "wof:country":"UG",
     "wof:geomhash":"67f24aa967e0511b9e6c42c3625d162b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242907561,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buregeya",
     "wof:parent_id":1092069635,
     "wof:placetype":"locality",

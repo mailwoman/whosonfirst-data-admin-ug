@@ -29,6 +29,12 @@
     "lbl:bbox":"33.13469,1.65475,33.17469,1.69475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8083199903487: \"e8502a97-847e-423e-87fe-db8213cae732\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":235237
+        "gn:id":235237,
+        "ovtr:id":"e8502a97-847e-423e-87fe-db8213cae732"
     },
     "wof:country":"UG",
     "wof:geomhash":"8ad7cb3b8b782e9a555b65400a25ad0a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243007087,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alyamese",
     "wof:parent_id":1092070941,
     "wof:placetype":"locality",

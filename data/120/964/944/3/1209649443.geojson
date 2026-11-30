@@ -30,6 +30,12 @@
     "lbl:bbox":"34.01333,1.19667,34.05333,1.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8121737919193: \"8139805f-56e7-46ba-88aa-18daad03d435\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":231916
+        "gn:id":231916,
+        "ovtr:id":"8139805f-56e7-46ba-88aa-18daad03d435"
     },
     "wof:country":"UG",
     "wof:geomhash":"9e33cc719f74a8fa99bc0d851ba4a9bd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209649443,
-    "wof:lastmodified":1566595162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Katekwana",
     "wof:parent_id":85632625,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"31.38,-0.98667,31.42,-0.94667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981325437858: \"b300fc46-0e3d-4c77-884c-2f6208bf34a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":230284
+        "gn:id":230284,
+        "ovtr:id":"b300fc46-0e3d-4c77-884c-2f6208bf34a9"
     },
     "wof:country":"UG",
     "wof:geomhash":"f99380b5eaf6379b21cd1160367af764",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326563789,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyesimbi",
     "wof:parent_id":1092071087,
     "wof:placetype":"locality",

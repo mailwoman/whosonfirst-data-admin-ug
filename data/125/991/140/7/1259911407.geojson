@@ -29,6 +29,12 @@
     "lbl:bbox":"32.28,0.68,32.32,0.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8958950405317: \"1fdc4c53-c625-4d23-b8e3-953ed7ba09e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":228105
+        "gn:id":228105,
+        "ovtr:id":"1fdc4c53-c625-4d23-b8e3-953ed7ba09e8"
     },
     "wof:country":"UG",
     "wof:geomhash":"4814e5597d2e6a135c2ce92254a7a357",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259911407,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Namusale",
     "wof:parent_id":1092072985,
     "wof:placetype":"locality",

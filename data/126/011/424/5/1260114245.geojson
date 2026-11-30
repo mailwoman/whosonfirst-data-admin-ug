@@ -27,6 +27,12 @@
     "lbl:bbox":"33.4468,0.61629,33.4868,0.65629",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964073274237: \"1d4f6ab2-5fb1-4aa3-a4ae-c69a5d31f011\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11553550
+        "gn:id":11553550,
+        "ovtr:id":"1d4f6ab2-5fb1-4aa3-a4ae-c69a5d31f011"
     },
     "wof:country":"UG",
     "wof:geomhash":"3239101abff0cab6788fc408e7e4a1fa",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260114245,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lwerera",
     "wof:parent_id":1092071603,
     "wof:placetype":"locality",

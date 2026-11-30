@@ -29,6 +29,12 @@
     "lbl:bbox":"32.94343,1.61962,32.98343,1.65962",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8077194873556: \"e728b72f-24fc-454f-a7ad-f1f130762b99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":235541
+        "gn:id":235541,
+        "ovtr:id":"e728b72f-24fc-454f-a7ad-f1f130762b99"
     },
     "wof:country":"UG",
     "wof:geomhash":"b15eb118c42a72dedb0472425a30e9ee",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310135995,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Achamidako",
     "wof:parent_id":1092070941,
     "wof:placetype":"locality",

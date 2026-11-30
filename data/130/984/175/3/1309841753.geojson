@@ -27,6 +27,12 @@
     "lbl:bbox":"30.25069,0.54122,30.29069,0.58122",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186450318094: \"df049e21-45a2-4eb2-8cc9-75cc24588d1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11402487
+        "gn:id":11402487,
+        "ovtr:id":"df049e21-45a2-4eb2-8cc9-75cc24588d1d"
     },
     "wof:country":"UG",
     "wof:geomhash":"68c6773bc487f66905292c9c9a8a61d7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309841753,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyamuyaga",
     "wof:parent_id":1092069635,
     "wof:placetype":"locality",

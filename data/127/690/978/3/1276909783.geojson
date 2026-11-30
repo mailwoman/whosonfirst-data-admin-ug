@@ -29,6 +29,12 @@
     "lbl:bbox":"31.3276,1.65693,31.3676,1.69693",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8939915557324: \"73197c5c-d89f-4a2f-8151-be179f8f80ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8081082
+        "gn:id":8081082,
+        "ovtr:id":"73197c5c-d89f-4a2f-8151-be179f8f80ba"
     },
     "wof:country":"UG",
     "wof:geomhash":"46947842d6a824c2dcdd9fc820ae4c48",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276909783,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyabukwenda",
     "wof:parent_id":1092068961,
     "wof:placetype":"locality",

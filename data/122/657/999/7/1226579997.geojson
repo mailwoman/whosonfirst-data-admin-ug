@@ -27,6 +27,12 @@
     "lbl:bbox":"33.22395,0.80911,33.26395,0.84911",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8329108803439: \"56cd2597-24a4-4ea6-a739-f708732f7fb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11552977
+        "gn:id":11552977,
+        "ovtr:id":"56cd2597-24a4-4ea6-a739-f708732f7fb0"
     },
     "wof:country":"UG",
     "wof:geomhash":"b454bd727675f236d8947fd58d3c0a0f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226579997,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Butekanga",
     "wof:parent_id":1092068917,
     "wof:placetype":"locality",

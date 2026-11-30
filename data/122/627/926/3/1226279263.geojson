@@ -29,6 +29,12 @@
     "lbl:bbox":"32.82494,0.23429,32.86494,0.27429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8785118874739: \"335da242-76c9-4c9e-8768-f75722a4de1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11357426
+        "gn:id":11357426,
+        "ovtr:id":"335da242-76c9-4c9e-8768-f75722a4de1f"
     },
     "wof:country":"UG",
     "wof:geomhash":"a300c619fd2c270d8948775c939420e6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226279263,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nantula",
     "wof:parent_id":1092072911,
     "wof:placetype":"locality",

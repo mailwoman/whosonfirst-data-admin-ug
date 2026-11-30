@@ -27,6 +27,12 @@
     "lbl:bbox":"32.06038,-0.01784,32.10038,0.02216",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8009109747165: \"0d6050e5-c916-40ea-82ec-1a9bceb94f48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11552329
+        "gn:id":11552329,
+        "ovtr:id":"0d6050e5-c916-40ea-82ec-1a9bceb94f48"
     },
     "wof:country":"UG",
     "wof:geomhash":"32419654a0349a6c8a0e1d14a300ee81",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209450885,
-    "wof:lastmodified":1566595239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ssemokombe",
     "wof:parent_id":85632625,
     "wof:placetype":"locality",

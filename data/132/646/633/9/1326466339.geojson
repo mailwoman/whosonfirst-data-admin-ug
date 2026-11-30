@@ -27,6 +27,12 @@
     "lbl:bbox":"33.22882,0.86024,33.26882,0.90024",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668353122492: \"52d3686b-9e17-4375-92fb-42c3986d65e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11552990
+        "gn:id":11552990,
+        "ovtr:id":"52d3686b-9e17-4375-92fb-42c3986d65e8"
     },
     "wof:country":"UG",
     "wof:geomhash":"6fedf6aceac999f0bcac1000b6f26f5b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326466339,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Butimbito",
     "wof:parent_id":1092068917,
     "wof:placetype":"locality",

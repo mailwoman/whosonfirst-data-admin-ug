@@ -29,6 +29,12 @@
     "lbl:bbox":"33.10692,0.38821,33.14692,0.42821",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981112832098: \"a4bfc65e-b919-4493-89cf-482640e0ce0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11356604
+        "gn:id":11356604,
+        "ovtr:id":"a4bfc65e-b919-4493-89cf-482640e0ce0b"
     },
     "wof:country":"UG",
     "wof:geomhash":"11d792b6b633fd13630a6991dbfea7c7",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259520479,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Namanyoni",
     "wof:parent_id":1092069145,
     "wof:placetype":"locality",

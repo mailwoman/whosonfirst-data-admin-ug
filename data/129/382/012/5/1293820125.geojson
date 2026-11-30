@@ -27,6 +27,12 @@
     "lbl:bbox":"34.25568,0.92987,34.29568,0.96987",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8630348232144: \"92820023-464b-4d6c-9d3b-6cc1231d01bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11433126
+        "gn:id":11433126,
+        "ovtr:id":"92820023-464b-4d6c-9d3b-6cc1231d01bd"
     },
     "wof:country":"UG",
     "wof:geomhash":"5639b51e15d5129fa11edc1e9632f00d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293820125,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bubilabi",
     "wof:parent_id":1092068753,
     "wof:placetype":"locality",

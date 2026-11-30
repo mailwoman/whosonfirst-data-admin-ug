@@ -29,6 +29,12 @@
     "lbl:bbox":"34.04667,1.29667,34.08667,1.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070844118887: \"1bf83ad9-cce7-40c3-964e-9b8da267198f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":229121
+        "gn:id":229121,
+        "ovtr:id":"1bf83ad9-cce7-40c3-964e-9b8da267198f"
     },
     "wof:country":"UG",
     "wof:geomhash":"ffb61d3e2e5c87cf98977c6fc0208d30",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293913779,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Momeri",
     "wof:parent_id":1092069307,
     "wof:placetype":"locality",

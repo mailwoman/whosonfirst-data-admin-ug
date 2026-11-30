@@ -29,6 +29,12 @@
     "lbl:bbox":"31.58,0.96333,31.62,1.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070144651010: \"849d21d5-d9a2-45cd-8e2d-a3ab9ccdfbf3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":231241
+        "gn:id":231241,
+        "ovtr:id":"849d21d5-d9a2-45cd-8e2d-a3ab9ccdfbf3"
     },
     "wof:country":"UG",
     "wof:geomhash":"8c78e362ef120879c089932122631a65",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343293549,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kilyanongo",
     "wof:parent_id":1092071543,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"33.63,1.21333,33.67,1.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8442901173965: \"efd5f683-1edd-4545-a991-3b51ce6cc989\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":228025
+        "gn:id":228025,
+        "ovtr:id":"efd5f683-1edd-4545-a991-3b51ce6cc989"
     },
     "wof:country":"UG",
     "wof:geomhash":"bf300681329a6d65a4b10576d24a2ae5",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1260322717,
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Napopongo",
     "wof:parent_id":1092073523,
     "wof:placetype":"locality",
