@@ -32,149 +32,23 @@
     "name:ara_x_preferred":[
         " \u0623\u0631\u0648\u0627"
     ],
-    "name:ara_x_variant":[
-        "\u0645\u0642\u0627\u0637\u0639\u0629 \u0623\u0631\u0648\u0627"
-    ],
-    "name:ast_x_preferred":[
-        "Distritu d'Arua"
-    ],
-    "name:ben_x_preferred":[
-        "\u0986\u09b0\u09c1\u09af\u09bc\u09be \u099c\u09c7\u09b2\u09be"
-    ],
-    "name:ceb_x_preferred":[
-        "Arua District"
-    ],
-    "name:dan_x_preferred":[
-        "Arua District"
-    ],
-    "name:deu_x_preferred":[
-        "Distrikt Arua"
-    ],
-    "name:ell_x_preferred":[
-        "\u0391\u03c1\u03bf\u03cd\u03b1"
-    ],
     "name:eng_x_preferred":[
-        "Arua"
-    ],
-    "name:eng_x_variant":[
-        "Arua District"
-    ],
-    "name:fas_x_preferred":[
-        "\u0646\u0627\u062d\u06cc\u0647 \u0622\u0631\u0648\u0627"
+        "Maracha"
     ],
     "name:fin_x_preferred":[
         "Aruan kaupunginosa"
     ],
-    "name:fra_x_preferred":[
-        "Arua"
-    ],
-    "name:guj_x_preferred":[
-        "\u0a86\u0ab0\u0ac2\u0a86 \u0a9c\u0abf\u0ab2\u0acd\u0ab2\u0acb"
-    ],
     "name:heb_x_preferred":[
         "\u05de\u05e8\u05d0\u05d3\u05d9"
-    ],
-    "name:hin_x_preferred":[
-        "\u0905\u0930\u0941\u0906 \u091c\u093f\u0932\u093e"
     ],
     "name:hun_x_preferred":[
         "Maracha"
     ],
-    "name:ind_x_preferred":[
-        "Distrik Arua"
-    ],
-    "name:ita_x_preferred":[
-        "Arua"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30a2\u30eb\u30a2\u770c"
-    ],
-    "name:kan_x_preferred":[
-        "\u0c85\u0cb0\u0cc1\u0cb5\u0cbe \u0c9c\u0cbf\u0cb2\u0ccd\u0cb2\u0cc6"
-    ],
     "name:kor_x_preferred":[
         "\uc544\ub8e8\uc544 \uad6c"
     ],
-    "name:kor_x_variant":[
-        "\uc544\ub8e8\uc544\uad6c"
-    ],
-    "name:lav_x_preferred":[
-        "Arua distikts"
-    ],
-    "name:lit_x_preferred":[
-        "Arua apskritis"
-    ],
-    "name:lug_x_preferred":[
-        "Arua"
-    ],
-    "name:mar_x_preferred":[
-        "\u0905\u0930\u0941\u0906 \u091c\u093f\u0932\u094d\u0939\u093e"
-    ],
-    "name:msa_x_preferred":[
-        "Arua District"
-    ],
-    "name:nan_x_preferred":[
-        "Arua Ko\u0101n"
-    ],
-    "name:nld_x_preferred":[
-        "Arua"
-    ],
-    "name:nob_x_preferred":[
-        "Arua"
-    ],
-    "name:pol_x_preferred":[
-        "Dystrykt Arua"
-    ],
-    "name:por_x_preferred":[
-        "Arua"
-    ],
-    "name:ron_x_preferred":[
-        "Districtul Arua"
-    ],
-    "name:rus_x_preferred":[
-        "\u0410\u0440\u0443\u0430"
-    ],
-    "name:sin_x_preferred":[
-        "\u0d85\u0dbb\u0dd4\u0dc0\u0dcf \u0daf\u0dd2\u0dc3\u0dca\u0dad\u0dca\u200d\u0dbb\u0dd2\u0d9a\u0dca\u0d9a\u0dba"
-    ],
-    "name:spa_x_preferred":[
-        "Distrito de Arua"
-    ],
-    "name:swa_x_preferred":[
-        "Wilaya ya Arua"
-    ],
-    "name:swe_x_preferred":[
-        "Aruadistriktet"
-    ],
-    "name:tam_x_preferred":[
-        "\u0b86\u0bb0\u0bcd\u0b89\u0b86 \u0bae\u0bbe\u0bb5\u0b9f\u0bcd\u0b9f\u0bae\u0bcd"
-    ],
-    "name:tel_x_preferred":[
-        "\u0c06\u0c30\u0c41\u0c35\u0c3e \u0c1c\u0c3f\u0c32\u0c4d\u0c32\u0c3e"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e40\u0e02\u0e15\u0e2d\u0e23\u0e31\u0e27"
-    ],
-    "name:tur_x_preferred":[
-        "Arua District"
-    ],
-    "name:ukr_x_preferred":[
-        "\u0420\u0430\u0439\u043e\u043d \u0410\u0440\u0443\u0430"
-    ],
-    "name:urd_x_preferred":[
-        "\u0627\u0631\u0648\u0627 \u0636\u0644\u0639"
-    ],
-    "name:vie_x_preferred":[
-        "Qu\u1eadn Arua"
-    ],
     "name:zho_cn_x_preferred":[
         "\u9a6c\u62c9\u67e5"
-    ],
-    "name:zho_x_preferred":[
-        "\u963f\u9b6f\u963f\u5340"
-    ],
-    "name:zul_x_preferred":[
-        "Arua District"
     ],
     "qs:a0":"Uganda",
     "qs:a0_lc":"UG",
@@ -217,13 +91,14 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fips:code":"UGD7",
+        "gn:id":7056292,
         "gp:id":20070412,
         "hasc:id":"UG.MH",
         "iso:code":"UG-320",
         "iso:id":"UG-320",
         "qs_pg:id":237422,
         "unlc:id":"UG-320",
-        "wd:id":"Q1229758"
+        "wd:id":"Q588927"
     },
     "wof:concordances_official":"iso:code",
     "wof:country":"UG",
@@ -248,7 +123,7 @@
         "swa",
         "eng"
     ],
-    "wof:lastmodified":1795802717,
+    "wof:lastmodified":1796117942,
     "wof:name":"Maracha",
     "wof:parent_id":9895094868,
     "wof:placetype":"region",
